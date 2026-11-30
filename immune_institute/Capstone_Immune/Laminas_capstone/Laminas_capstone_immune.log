@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  23 NOV 2026 19:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  30 NOV 2026 07:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -796,6 +796,10 @@ Package pdftex.def Info: img_immune/image_6.jpg  used on input line 257.
  [1
 
 {C:/Users/Carlos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./img_immune/image_6.jpg> <./img_immune/image2.png> <./img_immune/image5.png (PNG copy)>]
+Overfull \hbox (55.76714pt too wide) detected at line 283
+[][][][][][][][][][][] [][][][][][][]
+ []
+
 <img_immune/image_7.jpg, id=25, 1927.2pt x 1284.8pt>
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
@@ -808,18 +812,22 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  <./img_immune/image_7.jpg>]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 325.
+(Font)              <12> on input line 330.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 325.
+(Font)              <8> on input line 330.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 325.
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 325.
+(Font)              <6> on input line 330.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 330.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <6.5> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 330.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <6.5> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 330.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 325.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 330.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -827,21 +835,28 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [3
 
 {C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}]
-LaTeX Font Info:    Calculating math sizes for size <7.4> on input line 380.
+LaTeX Font Info:    Calculating math sizes for size <7.2> on input line 388.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.4> on input line 380.
+(Font)              <7.2> on input line 388.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.17996> on input line 380.
+(Font)              <5.03996> on input line 388.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.7> on input line 380.
-<Videos_terremoto/foto_zona_cero_2.jpg, id=41, 1927.2pt x 2569.6pt>
+(Font)              <3.59999> on input line 388.
+<Videos_terremoto/foto_zona_cero_2.jpg, id=43, 1927.2pt x 2569.6pt>
 File: Videos_terremoto/foto_zona_cero_2.jpg Graphic file (type jpg)
 <use Videos_terremoto/foto_zona_cero_2.jpg>
-Package pdftex.def Info: Videos_terremoto/foto_zona_cero_2.jpg  used on input line 380.
+Package pdftex.def Info: Videos_terremoto/foto_zona_cero_2.jpg  used on input line 388.
 (pdftex.def)             Requested size: 72.54623pt x 96.72832pt.
+LaTeX Font Info:    Calculating math sizes for size <7.4> on input line 388.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7.4> on input line 388.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.17996> on input line 388.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.7> on input line 388.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 380.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 388.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -849,74 +864,63 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [4
 
 {C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc} <./Videos_terremoto/foto_zona_cero_2.jpg>]
-LaTeX Font Info:    Calculating math sizes for size <7.6> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.6> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.31998> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.8> on input line 430.
-LaTeX Font Info:    Calculating math sizes for size <7.5> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.5> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.24997> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.75> on input line 430.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7.6> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 459.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7.5> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 430.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 459.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 430.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 459.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [5
 
-{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}]
-LaTeX Font Info:    Calculating math sizes for size <7.7> on input line 470.
+]
+LaTeX Font Info:    Calculating math sizes for size <7.7> on input line 499.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.7> on input line 470.
+(Font)              <7.7> on input line 499.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.38997> on input line 470.
+(Font)              <5.38997> on input line 499.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.84999> on input line 470.
-LaTeX Font Info:    Font shape `T1/phv/b/it' in size <8> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 470.
+(Font)              <3.84999> on input line 499.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7.7> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 470.
-<Videos_terremoto/sensor_ad21p.jpg, id=57, 821.0675pt x 568.1225pt>
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 499.
+LaTeX Font Info:    Calculating math sizes for size <7.5> on input line 499.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7.5> on input line 499.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.24997> on input line 499.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.75> on input line 499.
+<Videos_terremoto/sensor_ad21p.jpg, id=55, 821.0675pt x 568.1225pt>
 File: Videos_terremoto/sensor_ad21p.jpg Graphic file (type jpg)
 <use Videos_terremoto/sensor_ad21p.jpg>
-Package pdftex.def Info: Videos_terremoto/sensor_ad21p.jpg  used on input line 470.
+Package pdftex.def Info: Videos_terremoto/sensor_ad21p.jpg  used on input line 499.
 (pdftex.def)             Requested size: 84.2915pt x 58.32394pt.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 470.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 499.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [6
 
- <./Videos_terremoto/sensor_ad21p.jpg>]
+{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc} <./Videos_terremoto/sensor_ad21p.jpg>]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <7.7> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 502.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 531.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <7.7> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 502.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 531.
 <analisis_EDA/Pipeline_Deteccion_Vida.drawio.png, id=65, 2822.545pt x 1730.465pt>
 File: analisis_EDA/Pipeline_Deteccion_Vida.drawio.png Graphic file (type png)
 <use analisis_EDA/Pipeline_Deteccion_Vida.drawio.png>
-Package pdftex.def Info: analisis_EDA/Pipeline_Deteccion_Vida.drawio.png  used on input line 502.
+Package pdftex.def Info: analisis_EDA/Pipeline_Deteccion_Vida.drawio.png  used on input line 531.
 (pdftex.def)             Requested size: 159.31042pt x 97.67111pt.
-
-Overfull \vbox (8.56163pt too high) detected at line 502
- []
-
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 502.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 531.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -927,23 +931,23 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 <analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png, id=74, 1589.94pt x 433.62pt>
 File: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png Graphic file (type png)
 <use analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png>
-Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png  used on input line 533.
+Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png  used on input line 563.
 (pdftex.def)             Requested size: 173.55962pt x 47.33443pt.
-LaTeX Font Info:    Calculating math sizes for size <7.3> on input line 533.
+LaTeX Font Info:    Calculating math sizes for size <7.3> on input line 563.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.3> on input line 533.
+(Font)              <7.3> on input line 563.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.10997> on input line 533.
+(Font)              <5.10997> on input line 563.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.65> on input line 533.
+(Font)              <3.65> on input line 563.
 <analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png, id=75, 1300.86pt x 722.7pt>
 File: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png Graphic file (type png)
 <use analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png>
-Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png  used on input line 533.
+Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png  used on input line 563.
 (pdftex.def)             Requested size: 158.7563pt x 88.19794pt.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 533.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 563.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -952,10 +956,10 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  <./analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png> <./analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png>]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <7> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 588.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 618.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 588.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 618.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -963,23 +967,16 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [9
 
 ]
-LaTeX Font Info:    Calculating math sizes for size <9.8> on input line 619.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9.8> on input line 619.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.85997> on input line 619.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.9> on input line 619.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <7.5> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 619.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 649.
 <LaTex_figuras/fig3_filtrado_fase_cero_out.png, id=95, 546.3612pt x 368.577pt>
 File: LaTex_figuras/fig3_filtrado_fase_cero_out.png Graphic file (type png)
 <use LaTex_figuras/fig3_filtrado_fase_cero_out.png>
-Package pdftex.def Info: LaTex_figuras/fig3_filtrado_fase_cero_out.png  used on input line 619.
+Package pdftex.def Info: LaTex_figuras/fig3_filtrado_fase_cero_out.png  used on input line 649.
 (pdftex.def)             Requested size: 176.40646pt x 119.00435pt.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 619.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 649.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -987,17 +984,20 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [10
 
 {C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc} <./LaTex_figuras/fig3_filtrado_fase_cero_out.png>]
-LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9.2> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 656.
+LaTeX Font Info:    Calculating math sizes for size <7.6> on input line 686.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7.6> on input line 686.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.31998> on input line 686.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.8> on input line 686.
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <8.5> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 656.
-LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7.6> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 656.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 686.
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <7.6> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 656.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 686.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 656.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 686.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1005,29 +1005,25 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [11
 
 ]
-LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <9.8> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 700.
-LaTeX Font Info:    Calculating math sizes for size <6.9> on input line 700.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9.2> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 730.
+LaTeX Font Info:    Calculating math sizes for size <6.9> on input line 730.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.9> on input line 700.
+(Font)              <6.9> on input line 730.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.82997> on input line 700.
+(Font)              <4.82997> on input line 730.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.45> on input line 700.
+(Font)              <3.45> on input line 730.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <6.9> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 700.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 730.
 <img_immune/arquitectura_wide_deep.png, id=108, 1990.43625pt x 550.055pt>
 File: img_immune/arquitectura_wide_deep.png Graphic file (type png)
 <use img_immune/arquitectura_wide_deep.png>
-Package pdftex.def Info: img_immune/arquitectura_wide_deep.png  used on input line 700.
+Package pdftex.def Info: img_immune/arquitectura_wide_deep.png  used on input line 730.
 (pdftex.def)             Requested size: 150.79485pt x 41.672pt.
-
-Overfull \vbox (3.58739pt too high) detected at line 700
- []
-
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 700.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 730.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1038,18 +1034,18 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 <LaTex_figuras/fig1_impacto_real0.png, id=119, 527.571pt x 368.577pt>
 File: LaTex_figuras/fig1_impacto_real0.png Graphic file (type png)
 <use LaTex_figuras/fig1_impacto_real0.png>
-Package pdftex.def Info: LaTex_figuras/fig1_impacto_real0.png  used on input line 732.
+Package pdftex.def Info: LaTex_figuras/fig1_impacto_real0.png  used on input line 762.
 (pdftex.def)             Requested size: 138.46933pt x 96.73885pt.
 <LaTex_figuras/fig2_cuantificacion.png, id=120, 527.571pt x 353.8821pt>
 File: LaTex_figuras/fig2_cuantificacion.png Graphic file (type png)
 <use LaTex_figuras/fig2_cuantificacion.png>
-Package pdftex.def Info: LaTex_figuras/fig2_cuantificacion.png  used on input line 732.
+Package pdftex.def Info: LaTex_figuras/fig2_cuantificacion.png  used on input line 762.
 (pdftex.def)             Requested size: 144.21709pt x 96.73738pt.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7.3> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 732.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 762.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 732.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 762.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1057,66 +1053,77 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [13
 
  <./LaTex_figuras/fig1_impacto_real0.png> <./LaTex_figuras/fig2_cuantificacion.png>]
+<img_immune/evolucion_epocas_crnn.png, id=129, 896.148pt x 339.669pt>
+File: img_immune/evolucion_epocas_crnn.png Graphic file (type png)
+<use img_immune/evolucion_epocas_crnn.png>
+Package pdftex.def Info: img_immune/evolucion_epocas_crnn.png  used on input line 811.
+(pdftex.def)             Requested size: 184.94218pt x 70.09904pt.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 775.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 811.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [14
 
-]
-LaTeX Font Info:    Calculating math sizes for size <7.2> on input line 836.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.2> on input line 836.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.03996> on input line 836.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.59999> on input line 836.
-LaTeX Font Info:    Font shape `T1/phv/b/it' in size <7.2> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 836.
+ <./img_immune/evolucion_epocas_crnn.png>]
+<img_immune/matriz_confusion_aura5.png, id=136, 947.7006pt x 369.5406pt>
+File: img_immune/matriz_confusion_aura5.png Graphic file (type png)
+<use img_immune/matriz_confusion_aura5.png>
+Package pdftex.def Info: img_immune/matriz_confusion_aura5.png  used on input line 864.
+(pdftex.def)             Requested size: 187.78702pt x 73.22452pt.
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 836.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 864.
 (pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [15
 
+ <./img_immune/matriz_confusion_aura5.png>]
+File: img_immune/image_7.jpg Graphic file (type jpg)
+<use img_immune/image_7.jpg>
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 926.
+(pdftex.def)             Requested size: 27.02472pt x 256.07324pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [16
+
 ]
-<img_immune/image3.png, id=139, 2055.68pt x 685.56125pt>
+<img_immune/image3.png, id=150, 2055.68pt x 685.56125pt>
 File: img_immune/image3.png Graphic file (type png)
 <use img_immune/image3.png>
-Package pdftex.def Info: img_immune/image3.png  used on input line 883.
+Package pdftex.def Info: img_immune/image3.png  used on input line 973.
 (pdftex.def)             Requested size: 82.51282pt x 27.51192pt.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 883.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 973.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 883.
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 883.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 973.
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 973.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <9.5> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 883.
-LaTeX Font Info:    Calculating math sizes for size <9.5> on input line 883.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 973.
+LaTeX Font Info:    Calculating math sizes for size <9.5> on input line 973.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9.5> on input line 883.
+(Font)              <9.5> on input line 973.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.64996> on input line 883.
+(Font)              <6.64996> on input line 973.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.75> on input line 883.
+(Font)              <4.75> on input line 973.
 
-Overfull \vbox (0.80373pt too high) detected at line 883
+Overfull \vbox (0.80373pt too high) detected at line 973
  []
 
 File: img_immune/image_7.jpg Graphic file (type jpg)
 <use img_immune/image_7.jpg>
-Package pdftex.def Info: img_immune/image_7.jpg  used on input line 883.
+Package pdftex.def Info: img_immune/image_7.jpg  used on input line 973.
 (pdftex.def)             Requested size: 455.2446pt x 256.07324pt.
-[16
+[17
 
  <./img_immune/image3.png>]
 \tf@nav=\write6
@@ -1141,16 +1148,16 @@ Package rerunfilecheck Info: File `Laminas_capstone_immune.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  23946 strings out of 467871
- 460462 string characters out of 5417891
- 852430 words of memory out of 5000000
- 52216 multiletter control sequences out of 15000+600000
- 1000317 words of font info for 363 fonts, out of 8000000 for 9000
+ 460782 string characters out of 5417891
+ 852429 words of memory out of 5000000
+ 52213 multiletter control sequences out of 15000+600000
+ 990183 words of font info for 349 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,16n,123p,573b,685s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on Laminas_capstone_immune.pdf (16 pages, 3152823 bytes).
+ 128i,16n,123p,527b,730s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy5.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on Laminas_capstone_immune.pdf (17 pages, 3786327 bytes).
 PDF statistics:
- 263 PDF objects out of 1000 (max. 8388607)
- 33 named destinations out of 1000 (max. 500000)
- 113 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 282 PDF objects out of 1000 (max. 8388607)
+ 35 named destinations out of 1000 (max. 500000)
+ 123 words of extra memory for PDF output out of 10000 (max. 10000000)
 

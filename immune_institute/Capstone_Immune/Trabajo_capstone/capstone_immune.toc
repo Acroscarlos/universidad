@@ -29,7 +29,8 @@
 \contentsline {subsection}{\numberline {4.1}Validación Estadística: Verdad Base Real vs. Generación Estocástica PDS}{15}{subsection.51}%
 \contentsline {subsection}{\numberline {4.2}Análisis Gráfico del Acondicionamiento en Tiempo Discreto}{15}{subsection.56}%
 \contentsline {subsection}{\numberline {4.3}Desempeño Experimental del Pipeline Integrado y Evolución por Épocas}{18}{subsection.64}%
-\contentsline {section}{\numberline {5}CONCLUSIONES Y TRABAJOS FUTUROS}{18}{section.69}%
-\contentsline {subsection}{\numberline {5.1}Conclusiones}{18}{subsection.70}%
-\contentsline {subsection}{\numberline {5.2}Trabajos Futuros}{20}{subsection.71}%
-\contentsline {section}{\numberline {6}REFERENCIAS BIBLIOGRÁFICAS}{22}{section.72}%
+\contentsline {subsection}{\numberline {4.4}Matriz de Confusión y Desglose Real vs. Sintético}{20}{subsection.69}%
+\contentsline {section}{\numberline {5}CONCLUSIONES Y TRABAJOS FUTUROS}{21}{section.74}%
+\contentsline {subsection}{\numberline {5.1}Conclusiones}{21}{subsection.75}%
+\contentsline {subsection}{\numberline {5.2}Trabajos Futuros}{22}{subsection.76}%
+\contentsline {section}{\numberline {6}REFERENCIAS BIBLIOGRÁFICAS}{22}{section.77}%

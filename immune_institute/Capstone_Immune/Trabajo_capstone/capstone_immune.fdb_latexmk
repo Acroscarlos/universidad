@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795554650.18862 "c:/Users/Carlos/a_Workspace_Carlos/universidad/immune_institute/Capstone_Immune/Trabajo_capstone/capstone_immune.tex" "capstone_immune.pdf" "capstone_immune" 1795554656.40456 0
+["pdflatex"] 1796038251.03347 "c:/Users/Carlos/a_Workspace_Carlos/universidad/immune_institute/Capstone_Immune/Trabajo_capstone/capstone_immune.tex" "capstone_immune.pdf" "capstone_immune" 1796038264.31499 0
   "C:/Users/Carlos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795474232 82884 7092ddb3c99bcfd42463d1f7c0bda804 ""
   "C:/Users/Carlos/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1095.pk" 1794987942 21972 5d12574f50f3fbb7e6d6ddc9a74d2ff5 ""
   "C:/Users/Carlos/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1794743698 13333972 a95e7f6494fc882515389d17ab4b1b75 ""
@@ -139,14 +139,15 @@
   "LaTex_figuras/fig3_filtrado_fase_cero_out.png" 1794742700 309917 2d030f0918786779be8299276f4783b9 ""
   "analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png" 1794742700 262558 e3a15451eb514bd777175aa252e38f00 ""
   "analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png" 1794742700 532747 2658873f41456f8cdfa5a5a8d83e192b ""
-  "c:/Users/Carlos/a_Workspace_Carlos/universidad/immune_institute/Capstone_Immune/Trabajo_capstone/capstone_immune.tex" 1795554642 68915 605eb50e261437de600a44dc46f2e662 ""
-  "capstone_immune.aux" 1795554655 29346 10e1c5512481af79d5be04b2d596d170 "pdflatex"
-  "capstone_immune.tex" 1795554642 68915 605eb50e261437de600a44dc46f2e662 ""
-  "capstone_immune.toc" 1795554656 3983 3eb4db54196637d76cad6a956649922e "pdflatex"
+  "c:/Users/Carlos/a_Workspace_Carlos/universidad/immune_institute/Capstone_Immune/Trabajo_capstone/capstone_immune.tex" 1796038234 72015 45cb613c1031b77fdeb5885543d1f4ef ""
+  "capstone_immune.aux" 1796038263 31192 d64de8447c4559875199208e2ff2cdbd "pdflatex"
+  "capstone_immune.tex" 1796038234 72015 45cb613c1031b77fdeb5885543d1f4ef ""
+  "capstone_immune.toc" 1796038263 4100 5efbad52bd25da5be92496a69da656b7 "pdflatex"
   "img_immune/arquitectura_wide_deep.png" 1795264755 148469 d8e815799a572b7ee10e2015f87ff7cc ""
   "img_immune/image1_con_logo.png" 1794742700 494864 1a21313e5f0ccf792080c40cea7beb72 ""
   "img_immune/image2.png" 1794742700 259103 071fa58c1a956e2394b7ac8f8e165f06 ""
   "img_immune/image5.png" 1794742700 6907 1717b5c09ea16321a836d857dac1109a ""
+  "img_immune/matriz_confusion_aura5.png" 1796026260 348578 b9a56b4399de6b1733866116ddc5d6d0 ""
   (generated)
   "capstone_immune.aux"
   "capstone_immune.log"

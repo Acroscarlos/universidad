@@ -89,15 +89,15 @@
 \newcommand{\itemIndiceImmune}[3]{%
     \noindent
     {\color{immuneCyan}\rule[0.12cm]{0.55cm}{1.5pt}}%
-    \setlength{\fboxsep}{5pt}%
+    \setlength{\fboxsep}{6pt}%
     \setlength{\fboxrule}{1.2pt}%
     \fcolorbox{immuneCyan}{white}{%
-        \parbox[c][0.76cm][c]{9.2cm}{%
+        \parbox[c][0.90cm][c]{9.8cm}{%
             \setlength{\fboxsep}{0pt}%
             \colorbox{immuneDarkTeal}{%
                 \parbox[c][0.58cm][c]{0.58cm}{\centering\color{white}\bfseries\fontsize{11}{13}\selectfont #1}%
             }\hspace{0.28cm}%
-            \parbox[c]{7.95cm}{%
+            \parbox[c]{8.55cm}{%
                 \raggedright
                 {\bfseries\fontsize{8.0}{9.4}\selectfont\color{immuneText}#2}\\[0.5pt]
                 {\fontsize{6.6}{7.8}\selectfont\color{immuneText!75}#3}%
@@ -269,13 +269,13 @@
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.24\textwidth}
             \vspace{0.3cm}
-            {\bfseries\fontsize{20}{22}\selectfont\color{immuneCyan}\textgreater}{\bfseries\fontsize{20}{22}\selectfont\color{immuneDarkTeal}ÍNDICE}{\bfseries\fontsize{20}{22}\selectfont\color{immuneCyan}\_}
+            {\bfseries\fontsize{20}{22}\selectfont\color{immuneCyan}\textgreater}{\bfseries\fontsize{20}{22}\selectfont\color{immuneDarkTeal}ÍNDICE}{\bfseries\fontsize{20}{22}\selectfont\color{immuneCyan}}
         \end{column}
 
-        \begin{column}{0.75\textwidth}
+        \begin{column}{0.90\textwidth}
             \itemIndiceImmune{1.}{INTRODUCCIÓN}{Inmersión audiovisual en la Zona Cero, problemática física, coste de decisión y objetivos de AURA 5}
             \itemIndiceImmune{2.}{ESTADO DEL ARTE}{Limitaciones de la escucha aérea, fallos del Deep Learning estándar y paradigma pasivo}
-            \itemIndiceImmune{3.}{DESARROLLO (DATA \& AI PIPELINE)}{EDA acústico (Welch y Mel), síntesis física, Anti-Leakage y red Wide \& Deep}
+            \itemIndiceImmune{3.}{DESARROLLO}{EDA acústico, síntesis física, y red Wide \& Deep}
             \itemIndiceImmune{4.}{PRUEBAS Y RESULTADOS}{Fidelidad de captura digital, evolución del entrenamiento por épocas y métricas de clasificación}
             \itemIndiceImmune{5.}{CONCLUSIONES Y FUTURO TRABAJO}{Despliegue hacia Edge AI}
         \end{column}
@@ -286,7 +286,7 @@
 % LÁMINA 3: 1. INTRODUCCIÓN (I) — INMERSIÓN EN LA ZONA CERO (VÍDEO 30S)
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Inmersión en la Zona Cero: Realidad Operativa (Vídeo 30s)}
+    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Inmersión en la Zona Cero}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.60\textwidth}
@@ -304,7 +304,7 @@
                             \centering
                             \setlength{\fboxsep}{6pt}%
                             \colorbox{immuneCyan}{\parbox[c][0.8cm][c]{2.2cm}{\centering\color{white}\bfseries\large $\blacktriangleright$ PLAY}}\\[10pt]
-                            {\bfseries\fontsize{9.5}{11.5}\selectfont\color{white}VÍDEO OPERATIVO EN ZONA CERO (30s)}\\[4pt]
+                            {\bfseries\fontsize{9.5}{11.5}\selectfont\color{white}VÍDEO: ZONA CERO (30s)}\\[4pt]
                             {\scriptsize\color{immuneCyan}Haz clic aquí para reproducir: \texttt{adquisicion\_datos.mp4}}%
                         }%
                     }%
@@ -314,11 +314,16 @@
 
         \begin{column}{0.37\textwidth}
             \tarjetaConPestana{5.0cm}{4.2cm}{\textless CONTEXTO DEL VÍDEO\textgreater}{%
-                {\bfseries\fontsize{8.5}{10}\selectfont\color{immuneDarkTeal}¿Qué enfrentamos en terreno?}\par\vspace{4pt}
+                {\bfseries\fontsize{8.5}{10}\selectfont\color{immuneDarkTeal}¿A qué nos enfrentamos?}\par\vspace{4pt}
                 {\fontsize{7.5}{9.3}\selectfont
-                \textbf{1. Caos Acústico Superficial:} Operación simultánea de excavadoras, plantas eléctricas, sirenas y personal que enmascara cualquier sonido débil.\par\vspace{4pt}
+                \textbf{1. Ruido Acústico Superficial:} Operación simultánea de excavadoras, plantas eléctricas, sirenas y personal que enmascara cualquier sonido débil.\par\vspace{4pt}
                 \textbf{2. Oclusión Extrema:} Toneladas de mampostería y concreto armado compactado donde las víctimas no pueden gritar por hipoxia o agotamiento.\par\vspace{4pt}
                 \textbf{3. Señal de Supervivencia:} La mayoría de las víctimas solo pueden golpear rítmicamente un muro o tubería durante la ventana dorada de 72 horas.}%
+                {\color{immuneDarkTeal!40}\hrule height 0.4pt}\vspace{2.5pt}
+                {\fontsize{6.5}{7.8}\selectfont\itshape\color{immuneDarkTeal}
+                \textbf{Autoría:} Registro en terreno realizado por el autor.}%
+                
+                
             }
         \end{column}
     \end{columns}
@@ -328,7 +333,7 @@
 % LÁMINA 4: 1. INTRODUCCIÓN (II) — EVIDENCIA FOTOGRÁFICA EN TERRENO
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Referencia Visual: El Escombro y la Captación por Contacto}
+    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Referencia Visual}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.48\textwidth}
@@ -346,7 +351,7 @@
                             \centering
                             \setlength{\fboxsep}{5pt}%
                             \colorbox{immuneCyan}{\parbox[c][0.65cm][c]{2.0cm}{\centering\color{white}\bfseries\normalsize $\blacktriangleright$ PLAY}}\\[8pt]
-                            {\bfseries\fontsize{8.5}{10.2}\selectfont\color{white}VÍDEO: COLAPSO ESTRUCTURAL EN ZONA CERO}\\[3pt]
+                            {\bfseries\fontsize{8.5}{10.2}\selectfont\color{white}VÍDEO: COLAPSO ESTRUCTURAL}\\[3pt]
                             {\tiny\color{immuneCyan}Haz clic aquí para reproducir: \texttt{muestra\_estructura.mp4}}%
                         }%
                     }%
@@ -357,8 +362,11 @@
             \setlength{\fboxrule}{1.0pt}%
             \fcolorbox{immuneCyan}{immuneCardBg}{%
                 \parbox{6.1cm}{%
-                    \raggedright\fontsize{7.4}{9.0}\selectfont
-                    \textbf{El Muro de Escombros:} Más del \textbf{$99\%$ de la energía acústica} rebota en la interfaz concreto-aire por desacople de impedancia, dejando ciegos a los micrófonos aéreos.%
+                    \raggedright\fontsize{7.2}{8.8}\selectfont
+                    \textbf{Muro de Escombros:} Más del \textbf{$99\%$ de la energía acústica} rebota entre el concreto y el aire por desacople de impedancia, inutilizando a los micrófonos aéreos.\par\vspace{2.5pt}
+                    {\color{immuneCyan!60}\hrule height 0.4pt}\vspace{2pt}
+                    {\fontsize{6.5}{7.8}\selectfont\itshape\color{immuneDarkTeal}
+                    \textbf{Autoría:} Demostración en campo realizada por el autor.}%
                 }%
             }
         \end{column}
@@ -379,11 +387,27 @@
     \end{columns}
 \end{frame}
 
+
+
+
+
+
+
+
+
+
+
+
+%\end{itemize}
+
+
+
+
 % =========================================================================
 % LÁMINA 5: 1. INTRODUCCIÓN (III) — COSTE DE DECISIÓN Y OBJETIVOS DE AURA 5
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Coste de Decisión (BI) y Objetivos del Sistema AURA 5}
+    \immuneSectionHeader{1.}{INTRODUCCIÓN}{Objetivos}
 
     % Banda ejecutiva superior: El dilema de negocio en rescate
     \noindent
@@ -392,9 +416,10 @@
     \fcolorbox{immuneCyan}{immuneCardBg}{%
         \parbox{13.4cm}{%
             \fontsize{7.6}{9.2}\selectfont
-            \textbf{\color{immuneDarkTeal}DILEMA DE TOMA DE DECISIONES EN CAMPO:} 
-            \textbf{Falso Positivo} $\to$ Detener excavadoras y arriesgar rescatistas durante horas en un punto vacío. \quad|\quad 
-            \textbf{Falso Negativo} $\to$ No detectar una señal tenue de auxilio y perder una vida humana.%
+            \textbf{\color{immuneDarkTeal}OBJETIVO GENERAL:} 
+            
+            Desarrollar el sistema AURA 5 para la detección acústica no invasiva de sobrevivientes en estructuras colapsadas mediante el procesamiento digital de señales de contacto y una arquitectura neuronal híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}).
+
         }%
     }
     \vspace{0.16cm}
@@ -402,28 +427,32 @@
     % 4 Tarjetas de Objetivos (2x2)
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.48\textwidth}
-            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 1: CALIDAD Y FIDELIDAD TEMPORAL\textgreater}{%
+            %\item 
+            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 1: PROCESAMIENTO DE SEÑALES\textgreater}{%
                 {\fontsize{7.5}{9.1}\selectfont
-                Acondicionar vibraciones crudas a $16\text{ kHz}$ y $16\text{ bits}$ eliminando el ruido estructural sin desplazar ni un milisegundo la posición temporal de los impactos rítmicos.}%
+                Procesar las señales captadas por el sensor y los repositorios complementarios, aplicando filtrado digital y simulación de oclusión estructural.}%
+
             }
             \vspace{0.12cm}
-
-            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 2: SÍNTESIS GUIADA POR EL EDA\textgreater}{%
+            %    \item 
+            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 2: CARACTERIZAR VARIABLES\textgreater}{%
                 {\fontsize{7.5}{9.1}\selectfont
-                Auditar las grabaciones reales de la Zona Cero para construir un generador de pistas sintéticas en código Morse ($29\,953$ muestras) que resuelva el desbalance de clases.}%
+                Identificar y caracterizar las variables físicas mediante un Análisis Exploratorio de Datos (EDA).}%
             }
         \end{column}
-
+        %    \item 
         \begin{column}{0.48\textwidth}
-            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 3: VALIDACIÓN SIN FUGA DE DATOS\textgreater}{%
+            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 3: GENERACIÓN DE PISTAS\textgreater}{%
                 {\fontsize{7.5}{9.1}\selectfont
-                Consolidar un corpus de $65\,576$ tensores de $4.0\text{ s}$ bajo un esquema de repositorios aislados (\textit{Disjoint Pools}) y partición agrupada por archivo origen.}%
+                Generar un conjunto de datos de patrones rítmicos de auxilio en código Morse a partir del análisis exploratorio.}%
             }
             \vspace{0.12cm}
+            %    \item Entrenar y validar un modelo CRNN \textit{Wide \& Deep} para clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).
 
-            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 4: MODELADO\textgreater}{%
+
+            \tarjetaConPestana{6.4cm}{1.45cm}{\textless OBJETIVO 4: MODELADO Y VALIDACIÓN\textgreater}{%
                 {\fontsize{7.5}{9.1}\selectfont
-                Entrenar una red híbrida CRNN \textit{Wide \& Deep} para clasificar 4 escenarios (\texttt{Noise}, \texttt{Animal}, \texttt{Rhythmic}, \texttt{Voice}).}%
+                Entrenar y validar un modelo CRNN \textit{Wide \& Deep} para clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).}%
             }
         \end{column}
     \end{columns}
@@ -433,7 +462,7 @@
 % LÁMINA 6: 2. ESTADO DEL ARTE — FALLOS DEL DL ESTÁNDAR Y PARADIGMA PASIVO
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{2.}{ESTADO DEL ARTE}{Fallos del Deep Learning Estándar y Paradigma Pasivo}
+    \immuneSectionHeader{2.}{ESTADO DEL ARTE}{Limitaciones del Deep Learning Estándar}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.53\textwidth}
@@ -447,9 +476,9 @@
             {\fontsize{7.7}{9.4}\selectfont
             Una CNN pura ve el espectrograma como una foto estática sin memoria del pasado. \textbf{AURA 5} integra capas recurrentes (\textbf{GRU}) que recuerdan los instantes previos para distinguir patrones de golpes intencionales.}
 
-            \apartadoImmune{3. Fuga de Datos (\textit{Data Leakage}) Ambiental}
+            \apartadoImmune{3. Fuga de Datos}
             {\fontsize{7.7}{9.4}\selectfont
-            Mezclar la misma grabación de ruido de fondo en \textit{Train} y \textit{Test} hace que la red memorice el ruido en lugar de aprender la señal de vida.}
+            Mezclar la misma grabación de ruido de fondo en \textit{Train} y \textit{Val} hace que la red memorice el ruido en lugar de aprender la señal de vida.}
         \end{column}
         
         \begin{column}{0.44\textwidth}
@@ -459,7 +488,7 @@
                 \begin{itemize}
                     \setlength{\itemsep}{1.5pt}
                     \item \textbf{Seguridad:} No inyecta vibraciones que provoquen derrumbes secundarios.
-                    \item \textbf{Autonomía y Sigilo:} Maximiza la batería en campo y mantiene limpio el canal elástico.
+                    \item \textbf{Autonomía y Sigilo:} Maximiza la batería en campo y mantiene limpio el canal de escucha.
                 \end{itemize}}%
             }
             \vspace{0.14cm}
@@ -473,7 +502,7 @@
 % LÁMINA 7: 3. DESARROLLO (I) — ARQUITECTURA GENERAL DEL PIPELINE AURA 5
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{Arquitectura General del Pipeline AURA 5 (End-to-End)}
+    \immuneSectionHeader{3.}{DESARROLLO}{Arquitectura General del Pipeline AURA 5}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.53\textwidth}
@@ -483,14 +512,14 @@
             {\fontsize{7.7}{9.4}\selectfont
             \begin{itemize}
                 \setlength{\itemsep}{2pt}
-                \item \textbf{Ingesta y Caché Delta (\texttt{es\_audio\_nuevo}):} Unifica audios reales (\texttt{zona\_cero}) y repositorios externos (\texttt{voces\_espanol}, \texttt{gritos}, \texttt{sonidos\_perros\_gatos}, \texttt{urban\_sound}, \texttt{esr\_50}) evitando reprocesar archivos existentes.
+                \item \textbf{Ingesta y Caché (\texttt{es\_audio\_nuevo}):} Unifica audios reales (\texttt{zona\_cero}) y repositorios externos (\texttt{voces\_espanol}, \texttt{gritos}, \texttt{sonidos\_perros\_gatos}, \texttt{urban\_sound}, \texttt{esr\_50}) evitando reprocesar archivos existentes.
                 \item \textbf{Enrutador y Simulación de Hormigón:} Las pistas reales pasan directo a limpieza; las externas atraviesan un filtro de oclusión ($1000\text{ Hz}$) que simula un muro de concreto y la respuesta del sensor AD21P ($150\text{--}7500\text{ Hz}$).
-                \item \textbf{EDA, Síntesis Morse y \textit{Human-in-the-Loop}:} Balanceo con $29\,953$ muestras sintéticas y auditoría visual antes de entrenar.
+                \item \textbf{EDA y Generación de Datos:} Balanceo con $29\,953$ muestras sintéticas y auditoría antes de entrenar.
             \end{itemize}}
 
             \apartadoImmune{Fase 2: Procesamiento en GPU, CRNN y MLOps}
             {\fontsize{7.7}{9.4}\selectfont
-            Partición híbrida sin fuga ($65\,576$ tensores de $4.0\text{ s}$) $\to$ Extracción vectorizada en GPU $\to$ Red \textbf{CRNN \textit{Wide \& Deep}} $\to$ Guarda modelo solo si es mejor que el anterior (\texttt{.pth}/\texttt{.json}).}
+            Partición ($65\,576$ tensores de $4.0\text{ s}$) $\to$ Extracción vectorizada $\to$ Red \textbf{CRNN \textit{Wide \& Deep}} $\to$ Guarda modelo solo si es mejor que el anterior (\texttt{.pth}/\texttt{.json}).}
         \end{column}
 
         \begin{column}{0.44\textwidth}
@@ -505,18 +534,18 @@
 % LÁMINA 8: 3. DESARROLLO (II) — EDA: ENERGÍA (WELCH) Y ESPECTROGRAMAS MEL
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{EDA Acústico: Concentración de Energía (Welch) y Mel}
+    \immuneSectionHeader{3.}{DESARROLLO}{EDA Acústico}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.48\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}1. CONCENTRACIÓN DE ENERGÍA (WELCH) Y ZCR}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}1. CONCENTRACIÓN DE ENERGÍA}
             \vspace{0.06cm}
             \centering
             \imagenOPlaceholder{6.1cm}{3.1cm}{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png}{CRUDO_dashboard_estadisticas_GLOBAL.png}{Concentración de Energía PSD (Welch), ZCR y Balance}{dashboard_estadisticas_GLOBAL.png}
             \vspace{0.06cm}
             \raggedright
             {\fontsize{7.3}{8.9}\selectfont
-            \textbf{Hallazgo EDA:} La densidad espectral de potencia (\textbf{Método de Welch}) demuestra cómo la energía de cada clase se concentra en bajas frecuencias y cae abruptamente tras el muro de oclusión del hormigón ($1000\text{--}2500\text{ Hz}$), mientras los cruces por cero (\textbf{ZCR}) separan la fricción mecánica frente a la voz humana.}
+            \textbf{EDA:} La densidad espectral de potencia (\textbf{Método de Welch}) demuestra cómo la energía de cada clase se concentra en bajas frecuencias y cae abruptamente tras el muro de oclusión del hormigón ($1000\text{--}2500\text{ Hz}$), mientras los cruces por cero (\textbf{ZCR}) separan la fricción mecánica frente a la voz humana.}
         \end{column}
 
         \begin{column}{0.48\textwidth}
@@ -524,6 +553,7 @@
             \vspace{0.06cm}
             \centering
             \imagenOPlaceholder{6.1cm}{3.1cm}{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png}{CRUDO_dashboard_malla_GLOBAL.png}{Malla de Espectrogramas de Mel por Clasificación (4.0s)}{dashboard_malla_GLOBAL.png}
+            \par\vspace{0.06cm}
             \vspace{0.06cm}
             \raggedright
             {\fontsize{7.3}{8.9}\selectfont
@@ -536,11 +566,11 @@
 % LÁMINA 9: 3. DESARROLLO (III) — TABLA DE DATOS DEL EDA Y FÓRMULA CLAVE #1
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{Tabla de Datos del EDA y Limpieza Temporal (Fórmula \#1)}
+    \immuneSectionHeader{3.}{DESARROLLO}{Tabla de Resultados del EDA}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.54\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}TABLA DE DATOS OBTENIDA DEL ANÁLISIS EDA}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}TABLA DE DATOS OBTENIDA DEL EDA}
             \vspace{0.06cm}
             
             \renewcommand{\arraystretch}{1.14}
@@ -565,7 +595,7 @@
 
             \vspace{0.10cm}
             {\fontsize{7.4}{9.0}\selectfont
-            \textbf{Lectura Operativa:} El EDA reveló que un golpe real bajo escombros se extingue en \textbf{$67.73\text{ ms}$} (replicado en \textbf{$60.62\text{ ms}$} por nuestro motor sintético), con una energía RMS prácticamente idéntica ($0.0180$ vs. $0.0169$) bajo un entorno de ruido destructivo ($\text{SNR} = 4.60\text{ dB}$).}
+            El EDA reveló que un golpe real bajo escombros se extingue en \textbf{$67.73\text{ ms}$} (replicado en \textbf{$60.62\text{ ms}$} por nuestro motor sintético), con una energía RMS prácticamente idéntica ($0.0180$ vs. $0.0169$) bajo un entorno de ruido ($\text{SNR} = 4.60\text{ dB}$).}
         \end{column}
 
         \begin{column}{0.43\textwidth}
@@ -579,7 +609,7 @@
             \textbf{¿Por qué es vital para las Series Temporales?}
             \begin{itemize}
                 \setlength{\itemsep}{2pt}
-                \item Un filtro digital común limpia el ruido pero retrasa distintas frecuencias en distintos tiempos, deformando el ritmo del código Morse.
+                \item Un filtro digital común limpia el ruido pero retrasa distintas frecuencias en distintos tiempos.
                 \item Al filtrar hacia adelante ($H(e^{j\Omega})$) y luego invertido hacia atrás ($H^*(e^{j\Omega})$), las fases se cancelan ($\phi_{\text{total}}(\Omega) = 0$) y el \textbf{retraso temporal es exactamente cero ($\tau_g(\Omega) = 0$)}.
                 \item Así eliminamos la vibración del suelo ($<150\text{ Hz}$) dejando cada impacto en su milisegundo exacto.
             \end{itemize}}
@@ -591,11 +621,11 @@
 % LÁMINA 10: 3. DESARROLLO (IV) — PIPELINE SINTÉTICO Y FÓRMULA CLAVE #2
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{Pipeline de Datos Sintéticos Basado en el EDA (Fórmula \#2)}
+    \immuneSectionHeader{3.}{DESARROLLO}{Pipeline de Datos Sintéticos Basado en el EDA}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.50\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}MODELADO FÍSICO DE IMPACTOS ($29\,953$ PISTAS)}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}MODELADO DE IMPACTOS SINTÉTICOS}
             
             \cajaFormulaClave{6.6cm}{FÓRMULA CLAVE \#2: ECUACIÓN FÍSICA DEL IMPACTO SINTÉTICO}{%
                 $s_{\text{imp}}[n] = 0.7 \sin\!\left(2\pi \frac{f_0}{f_s} n\right) e^{-\beta n T_s} + 0.3 \, w_c[n] e^{-\gamma n T_s}$%
@@ -622,15 +652,15 @@
 % LÁMINA 11: 3. DESARROLLO (V) — ESTRATEGIA ANTI-DATA LEAKAGE
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{Prevención de Data Leakage: Piscinas Estancas (\textit{Pools})}
+    \immuneSectionHeader{3.}{DESARROLLO}{Prevención de Fuga de Datos}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.48\textwidth}
-            \tarjetaConPestana{6.7cm}{4.1cm}{\textless REPOSITORIOS SEPARADOS (FASE 1)\textgreater}{%
-                {\bfseries\fontsize{8.5}{10}\selectfont\color{immuneDarkTeal}Aislamiento Físico del Ruido de Fondo}\par\vspace{4pt}
+            \tarjetaConPestana{6.7cm}{4.1cm}{\textless REPOSITORIOS SEPARADOS\textgreater}{%
+                {\bfseries\fontsize{8.5}{10}\selectfont\color{immuneDarkTeal}Aislamiento del Ruido de Fondo}\par\vspace{4pt}
                 {\fontsize{7.6}{9.3}\selectfont
-                \textbf{El Riesgo:} Si se utiliza la misma grabación real de una excavadora para contaminar audios sintéticos de entrenamiento y de validación, la red neuronal memoriza la excavadora en lugar de aprender a detectar a la víctima.\par\vspace{5pt}
-                \textbf{Solución en AURA 5:} Desde el disco duro en la Fase 1, las grabaciones de ruido real de la Zona Cero se dividen en \textbf{dos repositorios separados}:
+                Si se utiliza la misma grabación real de una excavadora para contaminar audios sintéticos de entrenamiento y de validación, la red neuronal memoriza la excavadora en lugar de aprender a detectar a la víctima.\par\vspace{5pt}
+                \textbf{Solución:} Desde el disco duro en la Fase 1, las grabaciones de ruido real de la Zona Cero se dividen en \textbf{dos repositorios separados}:
                 \begin{itemize}
                     \setlength{\itemsep}{2pt}
                     \item \textbf{Pool Train ($80\%$):} Exclusivo para generar y mezclar muestras de entrenamiento.
@@ -640,15 +670,15 @@
         \end{column}
 
         \begin{column}{0.48\textwidth}
-            \tarjetaConPestana{6.3cm}{4.1cm}{\textless PARTICIÓN AGRUPADA (FASE 2)\textgreater}{%
+            \tarjetaConPestana{6.3cm}{4.1cm}{\textless PARTICIÓN AGRUPADA\textgreater}{%
                 {\bfseries\fontsize{8.5}{10}\selectfont\color{immuneDarkTeal}División por Archivo (\texttt{StratifiedGroupKFold})}\par\vspace{4pt}
                 {\fontsize{7.6}{9.3}\selectfont
-                \textbf{El Riesgo:} Cuando una grabación larga real se divide en varios fragmentos de $4.0\text{ s}$ (\texttt{audio\_part0}, \texttt{audio\_part1}...), un split aleatorio simple envía trozos de la misma persona tanto a \textit{Train} como a \textit{Test}.\par\vspace{5pt}
-                \textbf{Solución en AURA 5:}
+                Cuando una grabación larga real se divide en varios fragmentos de $4.0\text{ s}$ (\texttt{audio\_part0}, \texttt{audio\_part1}...), un split aleatorio simple envía trozos de la misma persona tanto a \textit{Train} como a \textit{Val}.\par\vspace{5pt}
+                \textbf{Solución:}
                 \begin{itemize}
                     \setlength{\itemsep}{2pt}
                     \item El particionador extrae la raíz original del archivo (\texttt{grupo\_base}) y aplica \textbf{\texttt{StratifiedGroupKFold}}.
-                    \item Todos los fragmentos de un mismo evento van juntos a Entrenamiento ($52\,417$ tensores) o juntos a Validación ($13\,159$ tensores).
+                    \item Todos los fragmentos de un mismo evento van juntos a Entrenamiento o juntos a Validación.
                 \end{itemize}}%
             }
         \end{column}
@@ -659,23 +689,23 @@
 % LÁMINA 12: 3. DESARROLLO (VI) — RED WIDE & DEEP, SERIES TEMPORALES Y FÓRMULA #3
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{3.}{DESARROLLO}{Red CRNN \textit{Wide \& Deep}, Series Temporales y Balanceo (\#3)}
+    \immuneSectionHeader{3.}{DESARROLLO}{Red \textit{Wide \& Deep}}
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.54\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}MODELADO CON MEMORIA (\texttt{USARWideDeepModel})}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}MODELADO CON MEMORIA}
             
-            \apartadoImmune{1) Rama Deep: CNN2D + Series Temporales GRU ($\to \mathbb{R}^{64}$)}
+            \apartadoImmune{1) Rama Deep: CNN2D + GRU ($\to \mathbb{R}^{64}$)}
             {\fontsize{6.9}{8.2}\selectfont
             Dos bloques \texttt{Conv2d} extraen patrones del Espectrograma Mel y entregan una \textbf{serie temporal de $101$ pasos} a una red \textbf{GRU de 2 capas}. \textbf{Nuestro trabajo toma en cuenta el pasado:} en cada instante $t$, el estado $h_t$ retiene la memoria de los impactos previos ($h_{t-1}, h_{t-2}\dots$) para descifrar la cadencia del código Morse.}
 
-            \apartadoImmune{2) Rama Wide: Indicadores Físicos Directos ($\to \mathbb{R}^{16}$)}
+            \apartadoImmune{2) Rama Wide: Indicadores Directos ($\to \mathbb{R}^{16}$)}
             {\fontsize{6.9}{8.2}\selectfont
             Un Perceptrón Multicapa (MLP) procesa 3 métricas globales del bloque de $4\text{ s}$ (\textit{Energía RMS}, \textit{Cruces por Cero ZCR} y \textit{Centroide de Frecuencia}) y se fusiona con la rama Deep ($\mathbf{z}_{\text{fus}} \in \mathbb{R}^{80}$) hacia las 4 clases operativas.}
 
-            \cajaFormulaClave{7.1cm}{FÓRMULA CLAVE \#3: PONDERACIÓN INVERSA EN FUNCIÓN DE PÉRDIDA}{%
-                $w_c = \frac{N_{\text{total}}}{C \cdot N_c} \implies \mathbf{w} = [2.686, \, 12.055, \, 0.366, \, 1.233]^T$%
-            }
+            %\cajaFormulaClave{7.1cm}{FÓRMULA CLAVE \#3: PONDERACIÓN INVERSA EN FUNCIÓN DE PÉRDIDA}{%
+            %    $w_c = \frac{N_{\text{total}}}{C \cdot N_c} \implies \mathbf{w} = [2.686, \, 12.055, \, 0.366, \, 1.233]^T$%
+            %}
         \end{column}
 
         \begin{column}{0.43\textwidth}
@@ -707,7 +737,7 @@
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.48\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}1. ENVOLVENTE DE IMPACTO REAL}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}1. FRECUENCIA DE MUESTREO}
             \vspace{0.06cm}
             \centering
             \imagenOPlaceholder{6.0cm}{3.4cm}{LaTex_figuras/fig1_impacto_real0.png}{LaTex_figuras/fig1_impacto_real0.png}{Impacto Real en Zona Cero y Envolvente de Decaimiento}{fig1_impacto_real0.png}
@@ -715,18 +745,18 @@
             \raggedright
             {\fontsize{7.3}{8.9}\selectfont
             
-            \textbf{Envolvente:} Captura a $16\text{ kHz}$ de un golpe sobre mampostería en la Zona Cero. Se observa cómo la envolvente roja mide con exactitud la caída de energía en el hormigón y cómo la ventana inferior captura $48$ muestras limpias en apenas $3.0\text{ ms}$.}
+            Captura a $16\text{ kHz}$ de un golpe sobre mampostería en la Zona Cero. Se observa cómo la envolvente roja mide la caída de energía en el hormigón y cómo la ventana inferior captura $48$ muestras limpias en apenas $3.0\text{ ms}$.}
         \end{column}
 
         \begin{column}{0.48\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}2. RESOLUCIÓN DE 16 BITS PARA MICRO-SEÑALES}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}2. RESOLUCIÓN DE 16 BITS}
             \vspace{0.06cm}
             \centering
             \imagenOPlaceholder{6.0cm}{3.4cm}{LaTex_figuras/fig2_cuantificacion.png}{LaTex_figuras/fig2_cuantificacion.png}{Fidelidad de Cuantificación a 16 Bits y Cota de Error}{fig2_cuantificacion.png}
             \vspace{0.06cm}
             \raggedright
             {\fontsize{7.3}{8.9}\selectfont
-            \textbf{Sensibilidad:} Con $65\,536$ niveles de resolución digital y el piso térmico del sensor a $-80\text{ dBFS}$ actuando como estabilizador natural (\textit{dither}), el error de digitalización no supera $\pm 1.52 \times 10^{-5}\text{ V}$, evitando perder golpes débiles de víctimas agotadas.}
+            Con $65\,536$ niveles de resolución digital y el piso térmico del sensor a $-80\text{ dBFS}$ actuando como estabilizador natural (\textit{dither}), el error de digitalización no supera $\pm 1.52 \times 10^{-5}\text{ V}$, evitando perder golpes débiles de víctimas agotadas.}
         \end{column}
     \end{columns}
 \end{frame}
@@ -739,46 +769,106 @@
 
     \begin{columns}[T, onlytextwidth]
         \begin{column}{0.46\textwidth}
-            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}CONVERGENCIA DE LA RED CRNN EN GPU}
+            {\bfseries\fontsize{9.8}{11.2}\selectfont\color{immuneDarkTeal}CONVERGENCIA DEL MODELO}
             \vspace{0.06cm}
             
+
+
+
+
+
+
             \renewcommand{\arraystretch}{1.12}
             \resizebox{\textwidth}{!}{%
             \begin{tabular}{ccccc}
                 \toprule
-                \textbf{Época} & \textbf{Train Loss} & \textbf{Val Loss} & \textbf{Val F1-Macro} & \textbf{ROC-AUC (OvR)} \\
+                \textbf{Época} & \textbf{Train Loss} & \textbf{Val Loss} & \textbf{Val F1} \\
                 \midrule
-                01 / 20 & 0.6294 & 0.4418 & 0.7452 & --- \\
-                05 / 20 & 0.3755 & 0.3396 & 0.8241 & --- \\
-                10 / 20 & 0.3313 & 0.3454 & 0.8044 & --- \\
-                14 / 20 & 0.3133 & 0.3097 & 0.8512 & --- \\
+                01 / 20 & 0.6294 & 0.4418 & 0.7452 \\
+                05 / 20 & 0.3755 & 0.3396 & 0.8241 \\
+                10 / 20 & 0.3313 & 0.3454 & 0.8044 \\
+                14 / 20 & 0.3133 & 0.3097 & 0.8512 \\
                 \midrule
-                \textbf{19 / 20} & \textbf{0.2694} & \textbf{0.3184} & \textcolor{immuneDarkTeal}{\textbf{0.8631}} & \textcolor{immuneDarkTeal}{\textbf{0.9927}} \\
+                \textbf{19 / 20} & \textbf{0.2694} & \textbf{0.3184} & \textcolor{immuneDarkTeal}{\textbf{0.8631}} \\
                 \midrule
-                20 / 20 & 0.2664 & 0.3089 & 0.8459 & --- \\
+                20 / 20 & 0.2664 & 0.3089 & 0.8459 \\
                 \bottomrule
             \end{tabular}%
             }
             \renewcommand{\arraystretch}{1.0}
 
             \vspace{0.10cm}
-            \apartadoImmune{Óptimo en Época 19}
+            \apartadoImmune{Época 19}
             {\fontsize{7.4}{9.0}\selectfont
-            Evaluado sobre $13\,159$ tensores de validación, \textbf{AURA 5} alcanzó en la \textbf{época 19} un \textbf{$\text{F1-Score Macro} = 0.8631$} y un \textbf{$\text{ROC-AUC} = 0.9927$}. El módulo \texttt{guardar\_modelo\_produccion} audita automáticamente el archivo \texttt{registro\_produccion.json} y solo promueve los nuevos pesos (\texttt{modelo\_usar\_v2.pth}) si superan la marca histórica, impidiendo regresiones en campo.}
+            Evaluado sobre $13\,159$ tensores de validación, \textbf{AURA 5} alcanzó en la \textbf{época 19} un \textbf{$\text{F1-Score} = 0.8631$}. El módulo \texttt{guardar\_modelo\_produccion} audita automáticamente el archivo \texttt{registro\_produccion.json} y solo promueve los nuevos pesos (\texttt{modelo\_usar\_v2.pth}) si superan la marca histórica, impidiendo regresiones en campo.}
         \end{column}
 
         \begin{column}{0.51\textwidth}
             \centering
-            \imagenOPlaceholder{6.5cm}{4.5cm}{evolucion_epocas_crnn.png}{img_immune/evolucion_epocas_crnn.png}{Curvas de Evolución por Épocas de AURA 5 (Loss, F1-Macro y ROC-AUC)}{evolucion_epocas_crnn.png}
+            \imagenOPlaceholder{6.5cm}{4.5cm}{evolucion_epocas_crnn.png}{img_immune/evolucion_epocas_crnn.png}{Curvas de Evolución por Épocas de AURA 5 (Loss, F1)}{evolucion_epocas_crnn.png}
         \end{column}
     \end{columns}
 \end{frame}
+
+
+
+
+% =========================================================================
+% LÁMINA 14B: 4. PRUEBAS Y RESULTADOS (III) — MATRIZ DE CONFUSIÓN Y REAL VS. SINTÉTICO
+% =========================================================================
+\begin{frame}[plain]
+    \immuneSectionHeader{4.}{PRUEBAS Y RESULTADOS}{Matriz de Confusión}
+
+    \begin{columns}[T, onlytextwidth]
+        \begin{column}{0.48\textwidth}
+            {\bfseries\fontsize{9.2}{10.5}\selectfont\color{immuneDarkTeal}MÉTRICAS POR CLASE}
+            \vspace{0.04cm}
+            
+            \renewcommand{\arraystretch}{1.10}
+            \resizebox{\textwidth}{!}{%
+            \begin{tabular}{lcccc}
+                \toprule
+                \textbf{Clase (Validación)} & \textbf{Precisión} & \textbf{Recall} & \textbf{F1-Score} & \textbf{Muestras ($N$)} \\
+                \midrule
+                0. \texttt{Noise\_General} & 0.8158 & 0.8279 & 0.8218 & $1\,220$ \\
+                1. \texttt{Target\_Animal} & 0.7228 & 0.8051 & 0.7617 & $272$ \\
+                2. \texttt{Target\_Rhythmic} & 0.9790 & 0.9729 & 0.9759 & $8\,982$ \\
+                3. \texttt{Target\_Voice} & 0.9320 & 0.9341 & 0.9330 & $2\,685$ \\
+                \midrule
+                \textbf{Total} & \textbf{0.8624} & \textbf{0.8850} & \textcolor{immuneDarkTeal}{\textbf{0.8631}} & $\mathbf{13\,159}$ \\
+                \midrule
+                \multicolumn{5}{l}{\textbf{\color{immuneDarkTeal}Datos Reales de Zona Cero ($N=44$):}} \\
+                -- \textbf{Golpes Reales} & 0.7857 & \textbf{0.8462} & 0.8148 & $13$ \\
+                -- \textbf{Ruido Real} & 0.9333 & \textbf{0.9032} & 0.9180 & $31$ \\
+                \bottomrule
+            \end{tabular}%
+            }
+            \renewcommand{\arraystretch}{1.0}
+
+            \vspace{0.08cm}
+            \apartadoImmune{Limitación Muestral y Falsas Alarmas}
+            {\fontsize{7.0}{8.4}\selectfont
+            \begin{itemize}
+                \setlength{\itemsep}{1pt}
+                \item \textbf{Impactos Reales ($n=13$ en Val):} Aunque el F1 global de \texttt{Target\_Rhythmic} ($0.9759$) se apoya en los $8\,969$ sintéticos, al aislar los $13$ golpes reales de Zona Cero el modelo detecta \textbf{$11/13$ ($84.6\%$)}, reportándose el tamaño muestral ($65$ totales: $52$ Train / $13$ Val) como limitación operativa.
+                \item \textbf{Falsas Alarmas ($n=31$ en Val):} En ruido real de terreno, logra un \textbf{$90.3\%$ ($28/31$)}, con solo $3$ falsas alarmas por crujidos de mampostería.
+            \end{itemize}}
+        \end{column}
+
+        \begin{column}{0.50\textwidth}
+            \centering
+            \vspace{0.08cm}
+            \imagenOPlaceholder{6.6cm}{4.5cm}{matriz_confusion_aura5.png}{img_immune/matriz_confusion_aura5.png}{Matriz de Confusión Global y Subconjunto Real Zona Cero}{matriz_confusion_aura5.png}
+        \end{column}
+    \end{columns}
+\end{frame}
+
 
 % =========================================================================
 % LÁMINA 15: 5. CONCLUSIONES Y FUTURO TRABAJO
 % =========================================================================
 \begin{frame}[plain]
-    \immuneSectionHeader{5.}{CONCLUSIONES}{Impacto Operativo y Hoja de Ruta del Sistema AURA 5}
+    \immuneSectionHeader{5.}{CONCLUSIONES}{Sistema AURA 5}
 
     % --- FILA SUPERIOR: 4 COLUMNAS DE CONCLUSIONES ---
     \begin{columns}[T, onlytextwidth]
@@ -790,7 +880,7 @@
         \begin{column}{0.23\textwidth}
             {\bfseries\fontsize{8.0}{9.4}\selectfont\color{immuneCyan}\textgreater\ CONCLUSIÓN 2}\\[2pt]
             {\fontsize{6.9}{8.4}\selectfont\color{immuneText}
-            \textbf{Síntesis basado en el EDA:} Las $29\,953$ pistas Morse replicaron la caída de energía real del hormigón ($60.62\text{ ms}$ vs. $67.73\text{ ms}$) resolviendo el desbalance.}
+            \textbf{Síntesis basado en el EDA:} Las $29\,953$ pistas Morse replicaron la caída de energía real del hormigón resolviendo el desbalance.}
         \end{column}
         \begin{column}{0.23\textwidth}
             {\bfseries\fontsize{8.0}{9.4}\selectfont\color{immuneCyan}\textgreater\ CONCLUSIÓN 3}\\[2pt]
@@ -800,7 +890,7 @@
         \begin{column}{0.23\textwidth}
             {\bfseries\fontsize{8.0}{9.4}\selectfont\color{immuneCyan}\textgreater\ CONCLUSIÓN 4}\\[2pt]
             {\fontsize{6.9}{8.4}\selectfont\color{immuneText}
-            \textbf{Precisión:} La fusión \textit{Wide \& Deep} con capas GRU alcanzó un $\text{F1-Macro} = 0.8631$ y un $\text{ROC-AUC} = 0.9927$.}
+            \textbf{Precisión:} La fusión \textit{Wide \& Deep} con capas GRU alcanzó un $\text{F1-Score} = 0.8631$}
         \end{column}
     \end{columns}
 
@@ -819,8 +909,8 @@
                     {\bfseries\fontsize{7.8}{9.2}\selectfont\color{immuneDarkTeal}PILARES DE AURA 5}\\[4pt]
                     \setlength{\fboxsep}{3pt}%
                     \colorbox{immuneDarkTeal}{\parbox{3.8cm}{\centering\color{white}\bfseries\tiny 1. Ingeniería Acústica y EDA Físico}}\\[3pt]
-                    \colorbox{immuneCyan!85!black}{\parbox{3.8cm}{\centering\color{white}\bfseries\tiny 2. Series Temporales CRNN Wide \& Deep}}\\[3pt]
-                    \colorbox{immuneDarkTeal}{\parbox{3.8cm}{\centering\color{white}\bfseries\tiny 3. Toma de Decisión y MLOps}}%
+                    \colorbox{immuneCyan!85!black}{\parbox{3.8cm}{\centering\color{white}\bfseries\tiny 2. Series Temporales}}\\[3pt]
+                    \colorbox{immuneDarkTeal}{\parbox{3.8cm}{\centering\color{white}\bfseries\tiny 3. Modelo Wide \& Deep}}%
                 }%
             }
         \end{column}
@@ -828,9 +918,9 @@
         \begin{column}{0.63\textwidth}
             {\bfseries\fontsize{9.2}{10.8}\selectfont\color{immuneCyan}\textgreater\textgreater\textgreater\textgreater\textgreater\color{immuneDarkTeal}TRABAJOS FUTUROS}\\[3pt]
             {\fontsize{7.2}{8.8}\selectfont\color{immuneText}
-            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Despliegue en Edge AI (Cuantización INT8):} Exportar \textbf{AURA 5} a ONNX / TensorRT para inferencia autónoma en NVIDIA Jetson Orin Nano o Raspberry Pi 5 integrada en el maletín del sensor.\par\vspace{2pt}
-            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Triangulación Espacial 3D mediante Arreglos de Sensores:} Sincronizar múltiples sensores AD21P aplicando correlación cruzada (\textbf{GCC-PHAT}) para localizar coordenadas $(x, y, z)$ bajo el escombro.\par\vspace{2pt}
-            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Arquitecturas \textit{Conformer} y Difusión Latente:} Incorporar autoatención temporal y restauración generativa para limpiar voces humanas severamente ocluidas por muros.}
+            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Despliegue en Edge AI:} Exportar \textbf{AURA 5} para inferencia en Raspberry Pi 5 integrada en el maletín del sensor.\par\vspace{2pt}
+            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Triangulación Espacial 3D mediante Arreglos de Sensores:} Sincronizar múltiples sensores aplicando correlación cruzada para localizar coordenadas $(x, y, z)$ bajo el escombro.\par\vspace{2pt}
+            \textcolor{immuneCyan}{\bfseries \textgreater} \textbf{Restauración generativa:} Incorporar autoatención temporal y restauración generativa para limpiar voces humanas severamente ocluidas por muros.}
         \end{column}
     \end{columns}
 \end{frame}

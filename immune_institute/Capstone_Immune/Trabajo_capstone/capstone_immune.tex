@@ -17,6 +17,7 @@
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{parskip}
+\emergencystretch=2em
 \usepackage[hidelinks, hypertexnames=false]{hyperref}
 \usepackage{bookmark}
 \usepackage{float}
@@ -181,14 +182,15 @@ Sin embargo, las señales crudas provenientes del transductor presentan un compo
 \subsection{Objetivos del Proyecto}
 
 \subsubsection{Objetivo General}
-Desarrollar e implementar el sistema AURA 5 para la detección acústica no invasiva de sobrevivientes en estructuras colapsadas mediante el procesamiento digital de señales piezoeléctricas de contacto y una arquitectura neuronal híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}).
+Desarrollar el sistema AURA 5 para la detección acústica no invasiva de sobrevivientes en estructuras colapsadas mediante el procesamiento digital de señales de contacto y una arquitectura neuronal híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}).
+
+
 \subsubsection{Objetivos Específicos}
 \begin{itemize}
-    \item Procesar y digitalizar las señales sísmico-acústicas captadas por el transductor piezoeléctrico HIKMICRO AD21P ($150\text{--}7500\text{ Hz}$) y los repositorios complementarios, aplicando filtrado digital y simulación de oclusión estructural.
-    \item Identificar y caracterizar las variables físicas, la concentración de energía espectral y los tiempos de amortiguamiento de los impactos reales en la Zona Cero mediante un Análisis Exploratorio de Datos (EDA) fundamentado en la Transformada de Hilbert, el estimador YIN y el método de Welch.
-    \item Generar un conjunto de datos estocástico de patrones rítmicos de auxilio en código Morse a partir de los parámetros físicos obtenidos en el análisis exploratorio.
-    \item Evaluar y entrenar una arquitectura neuronal híbrida CRNN \textit{Wide \& Deep} que integre descriptores físicos globales en tiempo discreto y espectrogramas de Mel para clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).
-    \item Validar el desempeño experimental del sistema mediante la verificación gráfica de las etapas de acondicionamiento digital.
+    \item Procesar las señales captadas por el sensor y los repositorios complementarios, aplicando filtrado digital y simulación de oclusión estructural.
+    \item Identificar y caracterizar las variables físicas mediante un Análisis Exploratorio de Datos (EDA).
+    \item Generar un conjunto de datos de patrones rítmicos de auxilio en código Morse a partir del análisis exploratorio.
+    \item Entrenar y validar un modelo CRNN \textit{Wide \& Deep} para clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).
 \end{itemize}
 
 \subsection{Alcance y Metodología}
@@ -206,7 +208,7 @@ Se utilizó la siguiente metodología dividida en dos fases secuenciales:
 \section{ESTADO DEL ARTE}
 
 \subsection{Tecnologías de Detección de Vida Bajo Escombros y Limitaciones Actuales}
-En el ámbito de la Búsqueda y Rescate Urbano (USAR), las tecnologías empleadas para localizar víctimas atrapadas se dividen tradicionalmente en sistemas ópticos (cámaras endoscópicas y termográficas), radares de penetración terrestre de banda ultraancha (UWB) y sistemas electroacústicos de escucha aérea. Sin embargo, en colapsos de mampostería densa y concreto armado, el polvo en suspensión, la opacidad del material y los múltiples planos de fractura anulan la visibilidad óptica y degradan severamente la penetración de las ondas electromagnéticas. Asimismo, aunque las cámaras acústicas de arreglo de micrófonos (como la HIKMICRO AI56) resultan útiles para mapear fuentes sonoras en la superficie, los micrófonos aéreos convencionales sufren pérdidas por reflexión superiores al $99\%$ al intentar captar sonidos subterráneos debido al severo desacople de impedancia acústica en la interfaz aire-hormigón.
+En el ámbito de la Búsqueda y Rescate Urbano (USAR), las tecnologías empleadas para localizar víctimas atrapadas se dividen tradicionalmente en sistemas ópticos (cámaras endoscópicas y termográficas), radares de penetración terrestre de banda ultraancha (UWB) y sistemas electroacústicos de escucha aérea. Sin embargo, en colapsos de mampostería densa y concreto armado, el polvo en suspensión, la opacidad del material y los múltiples planos de fractura anulan la visibilidad óptica y degradan severamente la penetración de las ondas electromagnéticas. Asimismo, aunque las cámaras acústicas de arreglo de micrófonos resultan útiles para mapear fuentes sonoras en la superficie, los micrófonos aéreos convencionales sufren pérdidas por reflexión superiores al $99\%$ al intentar captar sonidos subterráneos debido al severo desacople de impedancia acústica en la interfaz aire-hormigón.
 
 \subsection{Enfoque Pasivo: Ausencia de la Etapa de Conversión D/A}
 En los sistemas de exploración activa, tales como el sonar o la ecografía ultrasónica, es necesario incorporar conversores Digital-Analógicos (D/A) y filtros de reconstrucción para emitir pulsos de excitación periódicos hacia el medio físico. Por el contrario, el sistema AURA 5 fue desarrollado bajo una filosofía de operación estrictamente pasiva (de solo escucha) para evitar la inyección de vibraciones mecánicas artificiales que comprometan la estabilidad de estructuras con riesgo de derrumbe.
@@ -216,6 +218,7 @@ Bajo esta configuración, el transductor piezoeléctrico HIKMICRO AD21P actúa d
 % =========================================================================
 % 3. DESARROLLO
 % =========================================================================
+\newpage
 \section{DESARROLLO DEL SISTEMA AURA 5}
 
 \subsection{Funciones Discretas, Continuas y Propiedades en la Conversión A/D}
@@ -541,7 +544,7 @@ Finalmente, en la Figura~\ref{fig:filtrado} se validó el desempeño del filtrad
 \subsection{Desempeño Experimental del Pipeline Integrado y Evolución por Épocas}
 Para verificar y validar el comportamiento de la arquitectura propuesta, se entrenó el modelo \texttt{USARWideDeepModel} durante $20$ épocas en una GPU NVIDIA GeForce RTX 4060 empleando el optimizador Adam ($\text{lr} = 10^{-3}$, decaimiento de pesos de $10^{-4}$ y lotes de $B = 64$). Como se observa en la Tabla~\ref{tab:resultados_crnn} y en la Figura~\ref{fig:evolucion_epocas}, el seguimiento de las métricas en cada época permitió identificar el mejor desempeño en la época 19, alcanzando un \textbf{F1-Score de $0.8631$}, momento en el cual el pipeline promovió automáticamente los pesos hacia \texttt{produccion/modelo\_usar\_v2.pth}.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Evolución del Entrenamiento y Validación de la Arquitectura Híbrida CRNN (\textit{Wide \& Deep})}
 \label{tab:resultados_crnn}
@@ -563,7 +566,7 @@ Para verificar y validar el comportamiento de la arquitectura propuesta, se entr
 \end{tabular}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
     \IfFileExists{LaTex_figuras/evolucion_epocas_crnn.png}{%
         \includegraphics[width=0.88\textwidth]{LaTex_figuras/evolucion_epocas_crnn.png}%
@@ -586,6 +589,49 @@ Para verificar y validar el comportamiento de la arquitectura propuesta, se entr
     \label{fig:evolucion_epocas}
 \end{figure}
 
+\subsection{Matriz de Confusión y Desglose Real vs. Sintético}
+Con el propósito de auditar granularmente la capacidad de discriminación del modelo en la época óptima (época 19) sobre los $13\,159$ tensores del conjunto de validación, en la Tabla~\ref{tab:metricas_por_clase} se reportan las métricas de Precisión, Sensibilidad (\textit{Recall}), F1-Score y soporte muestral desglosadas para cada una de las cuatro categorías operativas, separando además dentro de la clase \texttt{Target\_Rhythmic} y \texttt{Noise\_General} el rendimiento obtenido sobre las muestras sintéticas/externas frente a las grabaciones reales capturadas con el sensor HIKMICRO AD21P en la Zona Cero.
+
+\begin{table}[htbp]
+\centering
+\caption{Métricas de Validación por Clase y Desglose entre Datos Sintéticos y Datos Reales de Zona Cero}
+\label{tab:metricas_por_clase}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Subconjunto en Validación} & \textbf{Precisión} & \textbf{Sensibilidad (Recall)} & \textbf{F1-Score} & \textbf{Muestras ($N_{\text{val}}$)} \\
+\midrule
+0. \texttt{Noise\_General} & 0.8158 & 0.8279 & 0.8218 & $1\,220$ \\
+1. \texttt{Target\_Animal} & 0.7228 & 0.8051 & 0.7617 & $272$ \\
+2. \texttt{Target\_Rhythmic} & 0.9790 & 0.9729 & 0.9759 & $8\,982$ \\
+3. \texttt{Target\_Voice} & 0.9320 & 0.9341 & 0.9330 & $2\,685$ \\
+\midrule
+\textbf{Promedio Global} & \textbf{0.8624} & \textbf{0.8850} & \textbf{0.8631} & $\mathbf{13\,159}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{\textbf{Subconjunto Real de Zona Cero en Validación ($N = 44$):}}} \\
+\quad -- \texttt{Target\_Rhythmic} (Solo Impactos Reales en Zona Cero) & 0.7857 & \textbf{0.8462} ($11/13$) & 0.8148 & $13$ \\
+\quad -- \texttt{Noise\_General} (Solo Ruido Real en Zona Cero) & 0.9333 & \textbf{0.9032} ($28/31$) & 0.9180 & $31$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+
+\begin{figure}[htbp]
+    \centering
+    \IfFileExists{matriz_confusion_aura5.png}{%
+        \includegraphics[width=0.95\textwidth]{matriz_confusion_aura5.png}%
+    }{%
+        \IfFileExists{img_immune/matriz_confusion_aura5.png}{%
+            \includegraphics[width=0.95\textwidth]{img_immune/matriz_confusion_aura5.png}%
+        }{%
+            \fcolorbox{immuneAccent}{white}{\parbox[c][5.0cm][c]{0.92\textwidth}{\centering\textbf{[PLACEHOLDER: Matriz de Confusión Global y Subconjunto Real Zona Cero (matriz\_confusion\_aura5.png)]}}}%
+        }%
+    }
+    \caption{A la izquierda (A), matriz de confusión global sobre los $13\,159$ tensores de validación. A la derecha (B), auditoría desagregada sobre las $44$ muestras exclusivamente reales de la Zona Cero en validación ($31$ de ruido estructural y $13$ de impactos reales).}
+    \label{fig:matriz_confusion}
+\end{figure}
+
 
 %\subsection{Discusión de Contribuciones y Validación de Hipótesis}
 %Los resultados experimentales obtenidos validan de manera integral las hipótesis técnicas y operativas formuladas en este Capstone Project:
@@ -598,12 +644,16 @@ Para verificar y validar el comportamiento de la arquitectura propuesta, se entr
 % =========================================================================
 % 5. CONCLUSIONES
 % =========================================================================
+\newpage
 \section{CONCLUSIONES Y TRABAJOS FUTUROS}
 
 \subsection{Conclusiones}
 El desarrollo de todos los objetivos planteados en este trabajo permitió estructurar y validar el pipeline completo de Procesamiento Digital de Señales e Inteligencia Artificial para la detección pasiva de sobrevivientes en el sistema AURA 5. A partir de la caracterización de la señal sísmico-acústica y del diseño de la cadena de conversión A/D (\textit{Sampler}, \textit{Quantizer} y \textit{Coder}) , se logró adquirir con fidelidad las micro-vibraciones en mampostería cumpliendo con el criterio de Nyquist-Shannon sin introducir solapamiento espectral (\textit{aliasing}) ni distorsión armónica \cite{Proakis, Oppenheim}. De igual manera, la implementación de ecuaciones en diferencias mediante el filtrado IIR Butterworth de 4.º orden con técnica bidireccional de fase cero (\texttt{filtfilt}) permitió suprimir la deriva de baja frecuencia y el ruido estructural manteniendo una respuesta de fase nula ($\phi_{\text{total}}(\Omega) = 0$), asegurando así la alineación temporal de los impactos de auxilio.
 
 Asimismo, la extracción de la envolvente analítica mediante la Transformada de Hilbert y el motor de generación estocástica ($29\,953$ muestras rítmicas) proporcionaron las bases físicas para conformar e integrar un dataset de $65\,576$ tensores, con el cual se entrenó y validó en GPU la arquitectura híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}), alcanzando un F1-Score de $0.8631$. Todo esto se transformó en una herramienta computacional modular programada en Python con control de calidad automatizado para producción, cumpliendo así con los requerimientos de sensibilidad, precisión temporal y confiabilidad operativa que exige la localización de vida y la toma de decisiones en estructuras colapsadas.
+
+
+El repositorio original de la Zona Cero contaba únicamente con $65$ tensores reales de impactos rítmicos ($52$ asignados a entrenamiento y $13$ a validación). Si bien el F1-Score global de la clase \texttt{Target\_Rhythmic} ($0.9759$) se apoya mayoritariamente en los $8\,969$ tensores sintéticos de validación, al aislar exclusivamente los $13$ impactos reales de terreno el modelo logró detectar correctamente \textbf{$11$ de los $13$ eventos ($\text{Sensibilidad} = 84.62\%$)}, perdiendo únicamente $2$ fragmentos cuya relación señal a ruido era extremadamente adversa ($\text{SNR} < -15\text{ dB}$). Aunque el reducido tamaño muestral de golpes reales en validación ($n=13$) constituye una limitación estadística inherente a la escasez de grabaciones en desastres reales, este resultado demuestra que las reglas físicas extraídas en el EDA permiten al modelo generalizar hacia impactos físicos verdaderos.
 
 \subsection{Trabajos Futuros}
 Para extender el alcance operativo de la plataforma AURA 5 en despliegues tácticos de campo, se proponen tres líneas de evolución tecnológica:
@@ -619,7 +669,7 @@ Se agradece el apoyo académico y técnico brindado por el profesor Gerlis Carop
 % =========================================================================
 % 6. REFERENCIAS BIBLIOGRÁFICAS
 % =========================================================================
-\newpage
+
 \section{REFERENCIAS BIBLIOGRÁFICAS}
 \renewcommand{\refname}{\vspace{-1.1cm}}
 \begin{thebibliography}{9}

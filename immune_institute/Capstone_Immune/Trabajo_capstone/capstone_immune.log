@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  24 NOV 2026 17:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  30 NOV 2026 07:30
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -372,7 +372,7 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \@float@everytoks=\toks32
 \@floatcapt=\box60
 )
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 88.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 89.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 ) (capstone_immune.aux
@@ -383,26 +383,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `capstone_immune.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Info: Redefining \. on input line 88.
-LaTeX Info: Redefining \% on input line 88.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Info: Redefining \. on input line 89.
+LaTeX Info: Redefining \% on input line 89.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -457,37 +457,37 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 88.
+Package hyperref Info: Link coloring OFF on input line 89.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <14.4> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 104.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 110.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 105.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 111.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 110.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 111.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 <img_immune/image5.png, id=3, 321.2pt x 321.2pt>
 File: img_immune/image5.png Graphic file (type png)
 <use img_immune/image5.png>
-Package pdftex.def Info: img_immune/image5.png  used on input line 119.
+Package pdftex.def Info: img_immune/image5.png  used on input line 120.
 (pdftex.def)             Requested size: 31.2982pt x 31.2936pt.
 <img_immune/image2.png, id=5, 501.875pt x 501.875pt>
 File: img_immune/image2.png Graphic file (type png)
 <use img_immune/image2.png>
-Package pdftex.def Info: img_immune/image2.png  used on input line 130.
+Package pdftex.def Info: img_immune/image2.png  used on input line 131.
 (pdftex.def)             Requested size: 204.85846pt x 204.85878pt.
 <img_immune/image1_con_logo.png, id=7, 2055.8406pt x 342.5598pt>
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 134.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 135.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [1
 
 {C:/Users/Carlos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc} <./img_immune/image1_con_logo.png> <./img_immune/image5.png (PNG copy)> <./img_immune/image2.png>]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 146.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 147.
  (capstone_immune.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
@@ -501,204 +501,204 @@ Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 25.
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 157.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 158.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [2]
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 163.
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 164.
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 179.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 180.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [3]
-File: img_immune/image1_con_logo.png Graphic file (type png)
-<use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 200.
-(pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
- [4]
-Overfull \hbox (48.21248pt too wide) in paragraph at lines 200--201
+Overfull \hbox (48.21248pt too wide) in paragraph at lines 202--203
 []\T1/phv/b/n/10.95 Fase 2 (En-tre-na-mien-to y va-li-da-ción del mo-de-lo hí-bri-do): \T1/phv/m/n/10.95 Se im-ple-men-tó \T1/cmtt/m/n/10.95 StratifiedGroupKFold
  []
 
 
-Overfull \hbox (23.56607pt too wide) in paragraph at lines 200--201
-\T1/phv/m/n/10.95 mien-to y va-li-da-ción. Pos-te-rior-men-te, se di-se-ñó un car-ga-dor li-ge-ro en CPU (\T1/cmtt/m/n/10.95 USARDatasetLight\T1/phv/m/n/10.95 )
- []
-
-
-Overfull \hbox (9.74524pt too wide) in paragraph at lines 200--201
-\T1/phv/m/n/10.95 aco-pla-do a un ex-trac-tor de ca-rac-te-rís-ti-cas vec-to-ri-za-do en GPU (\T1/cmtt/m/n/10.95 USARFeatureExtractorGPU\T1/phv/m/n/10.95 )
- []
-
-
-Overfull \hbox (7.69301pt too wide) in paragraph at lines 200--201
-\T1/phv/m/n/10.95 mas log-Mel con nor-ma-li-za-ción fí-si-ca fi-ja (ra-ma \T1/phv/m/sl/10.95 Deep\T1/phv/m/n/10.95 ) ha-cia el mo-de-lo \T1/cmtt/m/n/10.95 USARWideDeepModel\T1/phv/m/n/10.95 . 
+Underfull \hbox (badness 1454) in paragraph at lines 202--203
+\T1/phv/m/n/10.95 tre-na-mien-to y va-li-da-ción. Pos-te-rior-men-te, se di-se-ñó un car-ga-dor li-ge-ro en CPU
  []
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 219.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 203.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
-[5]
+[4]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 234.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 221.
+(pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
+ [5]
+File: img_immune/image1_con_logo.png Graphic file (type png)
+<use img_immune/image1_con_logo.png>
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 239.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [6]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 257.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 260.
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 259.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 262.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [7]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 275.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 278.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [8]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 297.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 300.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [9]
 LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10.95> not available
-(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 303.
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 306.
 
-Overfull \hbox (64.18881pt too wide) in paragraph at lines 305--306
+Overfull \hbox (64.18881pt too wide) in paragraph at lines 308--309
 []\T1/phv/b/n/10.95 Simulación de Oclu-sión y Res-pues-ta AD21P \T1/phv/m/n/10.95 (\T1/cmtt/m/n/10.95 aplicar_filtro_oclusion \T1/phv/m/n/10.95 y \T1/cmtt/m/n/10.95 aplicar_filtro_ad21p\T1/phv/m/n/10.95 ):
  []
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 316.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 319.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
 [10]
-Overfull \hbox (86.48264pt too wide) in paragraph at lines 331--332
-[]\T1/phv/m/n/10.95 Finalmente, to-dos los frag-men-tos atra-vie-san la in-yec-ción de es-tá-ti-ca elec-tró-ni-ca ADC (\T1/cmtt/m/n/10.95 inyectar_ruido_estatico
+Underfull \hbox (badness 1264) in paragraph at lines 334--335
+[]\T1/phv/m/n/10.95 Finalmente, to-dos los frag-men-tos atra-vie-san la in-yec-ción de es-tá-ti-ca elec-tró-ni-ca ADC
  []
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 332.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 335.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
 [11]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <12> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 333.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 336.
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 358.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 361.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [12]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 381.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 384.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [13]
-<img_immune/arquitectura_wide_deep.png, id=183, 1990.43625pt x 550.055pt>
+<img_immune/arquitectura_wide_deep.png, id=185, 1990.43625pt x 550.055pt>
 File: img_immune/arquitectura_wide_deep.png Graphic file (type png)
 <use img_immune/arquitectura_wide_deep.png>
-Package pdftex.def Info: img_immune/arquitectura_wide_deep.png  used on input line 392.
+Package pdftex.def Info: img_immune/arquitectura_wide_deep.png  used on input line 395.
 (pdftex.def)             Requested size: 418.82375pt x 115.74156pt.
 
-Overfull \hbox (6.08603pt too wide) in paragraph at lines 397--398
-\T1/phv/m/n/10.95 pre-sen-ta di-fe-ren-cias en la can-ti-dad de mues-tras por ca-te-go-ría, la fun-ción \T1/cmtt/m/n/10.95 calcular_pesos_clase
+Underfull \hbox (badness 1286) in paragraph at lines 400--401
+[]\T1/phv/m/n/10.95 Dado que el con-jun-to to-tal de $\OT1/cmr/m/n/10.95 65 576$ \T1/phv/m/n/10.95 ten-so-res ($\OT1/cmr/m/n/10.95 52 417$ \T1/phv/m/n/10.95 de en-tre-na-mien-to y $\OT1/cmr/m/n/10.95 13 159$ \T1/phv/m/n/10.95 de
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 400--401
+\T1/phv/m/n/10.95 va-li-da-ción) pre-sen-ta di-fe-ren-cias en la can-ti-dad de mues-tras por ca-te-go-ría, la fun-ción
  []
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 409.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 412.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
 [14 <./img_immune/arquitectura_wide_deep.png>]
-Overfull \hbox (46.40509pt too wide) in paragraph at lines 409--410
-\T1/phv/m/n/10.95 li-ge-ra en CPU (\T1/cmtt/m/n/10.95 USARDatasetLight\T1/phv/m/n/10.95 ), el mo-tor DSP vec-to-ri-za-do en GPU (\T1/cmtt/m/n/10.95 USARFeatureExtractorGPU\T1/phv/m/n/10.95 )
+Underfull \hbox (badness 1127) in paragraph at lines 412--413
+\T1/phv/m/n/10.95 la car-ga li-ge-ra en CPU (\T1/cmtt/m/n/10.95 USARDatasetLight\T1/phv/m/n/10.95 ), el mo-tor DSP vec-to-ri-za-do en GPU
  []
 
-<analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png, id=193, 1589.94pt x 433.62pt>
+
+Underfull \hbox (badness 1383) in paragraph at lines 412--413
+\T1/phv/m/n/10.95 (\T1/cmtt/m/n/10.95 USARFeatureExtractorGPU\T1/phv/m/n/10.95 ) y la red hí-bri-da (\T1/cmtt/m/n/10.95 USARWideDeepModel\T1/phv/m/n/10.95 ), in-te-gra-dos con
+ []
+
+<analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png, id=195, 1589.94pt x 433.62pt>
 File: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png Graphic file (type png)
 <use analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png>
-Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png  used on input line 434.
+Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png  used on input line 437.
 (pdftex.def)             Requested size: 400.61703pt x 109.25826pt.
-<analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png, id=194, 1300.86pt x 722.7pt>
+<analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png, id=196, 1300.86pt x 722.7pt>
 File: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png Graphic file (type png)
 <use analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png>
-Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png  used on input line 451.
+Package pdftex.def Info: analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png  used on input line 454.
 (pdftex.def)             Requested size: 400.61703pt x 222.55699pt.
 
-Overfull \hbox (2.02351pt too wide) in paragraph at lines 418--456
+Overfull \hbox (2.02351pt too wide) in paragraph at lines 421--459
 []\T1/phv/m/n/10.95 Antes de pro-ce-der al en-tre-na-mien-to neu-ro-nal, se com-pa-ra-ron los es-ta-dos an-tes (\T1/cmtt/m/n/10.95 antes_fase_1\T1/phv/m/n/10.95 )
  []
 
 
-Overfull \hbox (64.501pt too wide) in paragraph at lines 418--456
-\T1/phv/m/n/10.95 gi-cas, su-peran-do sa-tis-fac-to-ria-men-te la com-puer-ta de va-li-da-ción su-per-vi-sa-da (\T1/cmtt/m/n/10.95 validar_human_in_the_loop\T1/phv/m/n/10.95 ),
- []
-
-
-Overfull \hbox (25.51663pt too wide) in paragraph at lines 483--484
+Overfull \hbox (25.51663pt too wide) in paragraph at lines 486--487
 \T1/phv/m/n/10.95 ta-li-za-ción so-bre re-gis-tros reales de la Zo-na Ce-ro (\T1/cmtt/m/n/10.95 vida_morse_HM20260705073927_10_process.wav\T1/phv/m/n/10.95 ),
  []
 
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 484.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 487.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
 [15]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 484.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 487.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [16 <./analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png> <./analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png>]
-<LaTex_figuras/fig1_impacto_real0.png, id=212, 527.571pt x 368.577pt>
+<LaTex_figuras/fig1_impacto_real0.png, id=213, 527.571pt x 368.577pt>
 File: LaTex_figuras/fig1_impacto_real0.png Graphic file (type png)
 <use LaTex_figuras/fig1_impacto_real0.png>
-Package pdftex.def Info: LaTex_figuras/fig1_impacto_real0.png  used on input line 499.
+Package pdftex.def Info: LaTex_figuras/fig1_impacto_real0.png  used on input line 502.
 (pdftex.def)             Requested size: 355.08984pt x 248.07571pt.
-<LaTex_figuras/fig2_cuantificacion.png, id=214, 527.571pt x 353.8821pt>
+<LaTex_figuras/fig2_cuantificacion.png, id=215, 527.571pt x 353.8821pt>
 File: LaTex_figuras/fig2_cuantificacion.png Graphic file (type png)
 <use LaTex_figuras/fig2_cuantificacion.png>
-Package pdftex.def Info: LaTex_figuras/fig2_cuantificacion.png  used on input line 517.
+Package pdftex.def Info: LaTex_figuras/fig2_cuantificacion.png  used on input line 520.
 (pdftex.def)             Requested size: 355.08984pt x 238.18512pt.
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 523.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 526.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [17 <./LaTex_figuras/fig1_impacto_real0.png>]
-<LaTex_figuras/fig3_filtrado_fase_cero_out.png, id=225, 546.3612pt x 368.577pt>
+<LaTex_figuras/fig3_filtrado_fase_cero_out.png, id=227, 546.3612pt x 368.577pt>
 File: LaTex_figuras/fig3_filtrado_fase_cero_out.png Graphic file (type png)
 <use LaTex_figuras/fig3_filtrado_fase_cero_out.png>
-Package pdftex.def Info: LaTex_figuras/fig3_filtrado_fase_cero_out.png  used on input line 534.
+Package pdftex.def Info: LaTex_figuras/fig3_filtrado_fase_cero_out.png  used on input line 537.
 (pdftex.def)             Requested size: 355.08984pt x 239.5497pt.
-<LaTex_figuras/evolucion_epocas_crnn.png, id=228, 896.148pt x 339.669pt>
+File: img_immune/image1_con_logo.png Graphic file (type png)
+<use img_immune/image1_con_logo.png>
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 568.
+(pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
+ [18 <./LaTex_figuras/fig2_cuantificacion.png>]
+<LaTex_figuras/evolucion_epocas_crnn.png, id=239, 896.148pt x 339.669pt>
 File: LaTex_figuras/evolucion_epocas_crnn.png Graphic file (type png)
 <use LaTex_figuras/evolucion_epocas_crnn.png>
-Package pdftex.def Info: LaTex_figuras/evolucion_epocas_crnn.png  used on input line 584.
+Package pdftex.def Info: LaTex_figuras/evolucion_epocas_crnn.png  used on input line 587.
 (pdftex.def)             Requested size: 400.61703pt x 151.84932pt.
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 605.
-(pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
- [18 <./LaTex_figuras/fig2_cuantificacion.png>]
-File: img_immune/image1_con_logo.png Graphic file (type png)
-<use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 605.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 591.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [19 <./LaTex_figuras/fig3_filtrado_fase_cero_out.png>]
+<img_immune/matriz_confusion_aura5.png, id=248, 947.7006pt x 369.5406pt>
+File: img_immune/matriz_confusion_aura5.png Graphic file (type png)
+<use img_immune/matriz_confusion_aura5.png>
+Package pdftex.def Info: img_immune/matriz_confusion_aura5.png  used on input line 630.
+(pdftex.def)             Requested size: 432.48051pt x 168.63744pt.
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 613.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 647.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [20 <./LaTex_figuras/evolucion_epocas_crnn.png>]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 622.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 657.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
- [21]
+ [21 <./img_immune/matriz_confusion_aura5.png>]
 File: img_immune/image1_con_logo.png Graphic file (type png)
 <use img_immune/image1_con_logo.png>
-Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 643.
+Package pdftex.def Info: img_immune/image1_con_logo.png  used on input line 693.
 (pdftex.def)             Requested size: 597.50787pt x 99.55933pt.
  [22] (capstone_immune.aux
 LaTeX Info: Redefining \. on input line 8.
@@ -710,17 +710,17 @@ L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 14057 strings out of 467871
- 221670 string characters out of 5417891
- 667392 words of memory out of 5000000
- 42625 multiletter control sequences out of 15000+600000
- 683547 words of font info for 107 fonts, out of 8000000 for 9000
+ 14079 strings out of 467871
+ 222189 string characters out of 5417891
+ 667799 words of memory out of 5000000
+ 42641 multiletter control sequences out of 15000+600000
+ 687910 words of font info for 110 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  69i,17n,113p,1931b,781s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Carlos\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on capstone_immune.pdf (23 pages, 3199256 bytes).
+Output written on capstone_immune.pdf (23 pages, 3471237 bytes).
 PDF statistics:
- 515 PDF objects out of 1000 (max. 8388607)
- 98 named destinations out of 1000 (max. 500000)
- 323 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 528 PDF objects out of 1000 (max. 8388607)
+ 103 named destinations out of 1000 (max. 500000)
+ 336 words of extra memory for PDF output out of 10000 (max. 10000000)
 
