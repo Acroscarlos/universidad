@@ -31,15 +31,14 @@
 % Macro mantenido por compatibilidad (renderiza el texto limpio en la versión final)
 \newcommand{\bloqueNuevo}[1]{#1}
 
-% --- CONFIGURACIÓN DE ENCABEZADO Y PIE DE PÁGINA (PLANTILLA IMMUNE) ---
 \newcommand{\immuneHeaderLogo}{%
   \IfFileExists{img_immune/image1_con_logo.png}{%
-    \includegraphics[width=\textwidth]{img_immune/image1_con_logo.png}%
+    \raisebox{1.45cm}[0pt][0pt]{\includegraphics[width=\paperwidth]{img_immune/image1_con_logo.png}}%
   }{%
     \IfFileExists{./img_immune/image1_con_logo.png}{%
-      \includegraphics[width=\textwidth]{./img_immune/image1_con_logo.png}%
+      \raisebox{1.45cm}[0pt][0pt]{\includegraphics[width=\paperwidth]{./img_immune/image1_con_logo.png}}%
     }{%
-      \textbf{\large IMMUNE}\ \textcolor{immuneGray}{\small TECHNOLOGY INSTITUTE}%
+      \hspace*{2.5cm}\textbf{\large IMMUNE}\ \textcolor{immuneGray}{\small TECHNOLOGY INSTITUTE}%
     }%
   }%
 }
@@ -56,15 +55,18 @@
 
 \pagestyle{fancy}
 \fancyhf{}
+% Solo el encabezado se expande al ancho total de la hoja (\paperwidth); el pie mantiene sus márgenes originales
+\fancyheadoffset[L,R]{2.5cm}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0.4pt}
 \fancyhead[L]{\immuneHeaderLogo}
 \fancyfoot[L]{\immuneFooterTexto}
 \fancyfoot[R]{\footnotesize\textcolor{immuneGray}{\textbf{\thepage}}}
 
-% Aplicar el mismo encabezado y pie en páginas de inicio de capítulo
+% Aplicar el mismo estilo en páginas de inicio de capítulo
 \fancypagestyle{plain}{%
     \fancyhf{}%
+    \fancyheadoffset[L,R]{2.5cm}%
     \renewcommand{\headrulewidth}{0pt}%
     \renewcommand{\footrulewidth}{0.4pt}%
     \fancyhead[L]{\immuneHeaderLogo}%
@@ -90,13 +92,16 @@
 % =========================================================================
 \begin{titlepage}
     \thispagestyle{fancy}
-    \vspace*{0.8cm}
+    \fancyfoot{} % Oculta el número 1 en la portada para que no se duplique en la pág. 2
+    \renewcommand{\footrulewidth}{0pt}
+    \raggedright % Evita que se partan con guion "Es-tructuras" y "Proce-samiento"
+    \vspace*{1.5cm}
     
     {\Large\textcolor{immuneGray}{Memoria de Capstone Project}}\\[0.6cm]
     
-    {\huge\bfseries\textcolor{immuneDark}{Detección Acústica de Sobrevivientes en Estructuras Colapsadas:}}\\[0.3cm]
+    {\huge\bfseries\textcolor{immuneDark}{Detección Acústica de Sobrevivientes en Estructuras Colapsadas aplicando CRNN}}\\[0.3cm]
 
-    {\Large\bfseries\textcolor{immuneGray}{Un Enfoque no Invasivo Basado en PDS y Modelos Recurrentes Convolucionales}}\\[0.8cm]
+    {\Large\bfseries\textcolor{immuneGray}{Sistema AURA 5 (\textit{Asistente Acústico de Rescate Urbano}): Procesamiento Digital de Señales, Series Temporales y Redes Híbridas Wide \& Deep}}\\[0.8cm]
     
     {\large\bfseries\textcolor{immuneAccent}{IA \& Data Science for Business 2606PDSS / 2510MIAP}}\\[1.0cm]
     
@@ -132,17 +137,17 @@
 % PÁGINA DE ÍNDICE VISUAL Y DETALLADO (SEGÚN PÁGINA 2 DE LA PLANTILLA)
 % =========================================================================
 \newpage
-\section*{ÍNDICE}
+\section*{ESTRUCTURA DE LA MEMORIA}
 
 \noindent
 \renewcommand{\arraystretch}{1.8}
-\begin{tabular}{@{}p{0.8cm}p{5.2cm}p{8.8cm}@{}}
+\begin{tabular}{@{}p{0.8cm}p{5.2cm}>{\raggedright\arraybackslash}p{8.8cm}@{}}
     \toprule
-    \textbf{1.} & \textbf{INTRODUCCIÓN} & \textit{Contexto Operacional en Zona Cero, Motivación y Objetivos del Sistema USAR V2.1} \\
+    \textbf{1.} & \textbf{INTRODUCCIÓN} & \textit{Contexto Operacional en Zona Cero, Motivación y Objetivos del Sistema AURA 5} \\
     \textbf{2.} & \textbf{ESTADO DEL ARTE} & \textit{Limitaciones de Escucha Aérea, Transducción Piezoeléctrica Pasiva y Modelos CRNN} \\
     \textbf{3.} & \textbf{DESARROLLO} & \textit{Fundamentos de PDS, Preprocesamiento Físico, Generación Estocástica y Red Wide \& Deep} \\
-    \textbf{4.} & \textbf{PRUEBAS Y RESULTADOS} & \textit{Validación de Verdad Base, Análisis Gráfico, Desempeño y Evolución por Épocas} \\
-    \textbf{5.} & \textbf{CONCLUSIONES} & \textit{Síntesis de Logros Técnicos, Impacto Operativo y Líneas de Trabajo Futuro} \\
+    \textbf{4.} & \textbf{PRUEBAS Y RESULTADOS} & \textit{Análisis Gráfico, Desempeño y Evolución por Épocas} \\
+    \textbf{5.} & \textbf{CONCLUSIONES} & \textit{Impacto Operativo y Trabajo Futuro} \\
     \bottomrule
 \end{tabular}
 \renewcommand{\arraystretch}{1.0}
@@ -155,7 +160,7 @@
 % RESUMEN EJECUTIVO (ABSTRACT)
 % =========================================================================
 \section*{Resumen Ejecutivo (Abstract)}
-Este trabajo abordó la detección acústica no invasiva de sobrevivientes en estructuras colapsadas durante operaciones de Búsqueda y Rescate Urbano (USAR), escenario donde el estado de las víctimas impide la emisión de gritos y la opacidad del entorno inutiliza los sensores ópticos. Para ello, se empleó el sensor piezoeléctrico de contacto HIKMICRO AD21P para captar de forma pasiva las vibraciones elásticas de baja frecuencia ($150\text{--}7500\text{ Hz}$) en la mampostería, lo que permitió discriminar patrones rítmicos de impacto y emisiones biológicas frente al ruido de la Zona Cero. Una vez captada la respuesta analógica, se acondicionó la señal mediante las etapas de muestreo (\textit{Sampler}), cuantificación (\textit{Quantizer}) y codificación (\textit{Coder}) a una tasa de $f_s = 16\text{ kHz}$ ($t = nT_s$), cumpliendo con el criterio de Nyquist y utilizando codificación PCM de 16 bits junto con un piso de estática a $-80\text{ dBFS}$ como ruido aditivo de \textit{dither} natural para prevenir la distorsión de micro-señales. Luego se aplicó un filtrado IIR Butterworth de 4.º orden de fase cero ($H(e^{j\Omega})$) para suprimir la deriva de línea base y el ruido estructural sin introducir retardo de grupo, asegurando así la preservación temporal de los impactos. Finalmente, mediante un pipeline de ingeniería de datos libre de fuga de información (\textit{Disjoint Pools} y \texttt{StratifiedGroupKFold}), se generó un dataset consolidado de $65\,576$ tensores acústicos de $4.0\text{ s}$ para entrenar en GPU una red híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}) capaz de clasificar cuatro categorías tácticas (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}). Todo esto permitió obtener en validación un F1-Score Macro de $0.8631$ y un ROC-AUC de $0.9927$, garantizando la confiabilidad requerida en la toma de decisiones críticas y el análisis táctico de señales de vida.
+Este trabajo abordó la detección acústica no invasiva de sobrevivientes en estructuras colapsadas durante operaciones de Búsqueda y Rescate Urbano (USAR), escenario donde el estado de las víctimas impide la emisión de gritos y la opacidad del entorno inutiliza los sensores ópticos. Para ello, se empleó el sensor piezoeléctrico de contacto HIKMICRO AD21P para captar de forma pasiva las vibraciones elásticas de baja frecuencia ($150\text{--}7500\text{ Hz}$) en la mampostería, lo que permitió discriminar patrones rítmicos de impacto y emisiones biológicas frente al ruido de la Zona Cero. Una vez captada la respuesta analógica, se acondicionó la señal mediante las etapas de muestreo (\textit{Sampler}), cuantificación (\textit{Quantizer}) y codificación (\textit{Coder}) a una tasa de $f_s = 16\text{ kHz}$ ($t = nT_s$), cumpliendo con el criterio de Nyquist y utilizando codificación PCM de 16 bits junto con un piso de estática a $-80\text{ dBFS}$ como ruido aditivo de \textit{dither} natural para prevenir la distorsión de micro-señales. Luego se aplicó un filtrado IIR Butterworth de 4.º orden de fase cero ($H(e^{j\Omega})$) para suprimir la deriva de línea base y el ruido estructural sin introducir retardo de grupo, asegurando así la preservación temporal de los impactos. Finalmente, mediante un pipeline de ingeniería de datos, se generó un dataset de $65\,576$ tensores acústicos de $4.0\text{ s}$ para entrenar en GPU una red híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}) capaz de clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}), la cual obtuvo en validación un F1-Score de $0.8631$.
 
 \textbf{Palabras clave:} Procesamiento Digital de Señales, Detección Acústica, Criterio de Nyquist-Shannon, Cuantificación PCM, Filtrado de Fase Cero, Redes Convolucionales Recurrentes (CRNN), Búsqueda y Rescate Urbano (USAR).
 
@@ -164,65 +169,59 @@ Este trabajo abordó la detección acústica no invasiva de sobrevivientes en es
 % =========================================================================
 % 1. INTRODUCCIÓN
 % =========================================================================
-\section{INTRODUCCIÓN: Contexto Operacional, Motivación y Objetivos del Sistema USAR V2.1}
+\section{INTRODUCCIÓN Y CONTEXTO OPERACIONAL}
 
 \subsection{Motivación y Problemática en la Zona Cero}
-En las operaciones de Búsqueda y Rescate Urbano (USAR) dentro de la ``Zona Cero'' de un colapso estructural, la localización oportuna de sobrevivientes es una tarea crítica que se ve limitada por la severa atenuación acústica que sufren las ondas sonoras al atravesar escombros heterogéneos. Adicionalmente, la operación continua de maquinaria pesada y generadores eléctricos en la superficie genera un elevado piso de ruido ambiental que enmascara las tenues emisiones de auxilio. Por esta razón, la escucha aérea tradicional resulta ineficaz, debido a que el desacople de impedancia en la interfaz aire-concreto refleja casi la totalidad de la energía acústica, impidiendo que los micrófonos convencionales capten señales biológicas bajo la estructura.
+En las operaciones de Búsqueda y Rescate Urbano (USAR) dentro de la zona cero de un colapso estructural, la localización oportuna de sobrevivientes es una tarea crítica que se ve limitada por la severa atenuación acústica que sufren las ondas sonoras al atravesar escombros heterogéneos. Adicionalmente, la operación continua de maquinaria pesada y generadores eléctricos en la superficie genera un elevado piso de ruido ambiental que enmascara las tenues emisiones de auxilio. Por esta razón, la escucha aérea tradicional resulta ineficaz, debido a que el desacople de impedancia en la interfaz aire-concreto refleja casi la totalidad de la energía acústica, impidiendo que los micrófonos convencionales capten señales biológicas bajo la estructura.
 
-En vista de esta situación, el sistema USAR V2.1 incorpora el transductor piezoeléctrico de contacto HIKMICRO AD21P, encargado de captar las vibraciones directamente sobre la mampostería o el concreto armado. Al acoplarse físicamente al medio sólido, el sensor prescinde de la vía aérea para registrar de forma pasiva las ondas elásticas mecánicas que se propagan por la estructura, lo que permite adquirir con alta sensibilidad golpes rítmicos y señales acústicas de baja frecuencia en la banda de $150$ a $7500\text{ Hz}$, aislando la firma de vida frente a la interferencia superficial.
+En vista de esta situación, el sistema AURA 5 incorpora el transductor piezoeléctrico de contacto HIKMICRO AD21P, encargado de captar las vibraciones directamente sobre la mampostería o el concreto armado. Al acoplarse físicamente al medio sólido, el sensor prescinde de la vía aérea para registrar de forma pasiva las ondas elásticas mecánicas que se propagan por la estructura, lo que permite adquirir con alta sensibilidad golpes rítmicos y señales acústicas de baja frecuencia en la banda de $150$ a $7500\text{ Hz}$, aislando la firma de vida frente a la interferencia superficial.
 
 Sin embargo, las señales crudas provenientes del transductor presentan un comportamiento altamente estocástico, ya que se encuentran contaminadas por ruido térmico, interferencia mecánica y pérdidas por absorción elástica del concreto. Una falla en el acondicionamiento de estas señales provocaría que la información útil de auxilio, como micro-vibraciones o impactos de baja amplitud, quede sepultada bajo el piso de ruido o deformada por distorsiones de fase, perdiendo la capacidad de detección en campo. Para evitar este problema, el Procesamiento Digital de Señales (PDS) se utiliza como parte fundamental para transformar la señal continua en una secuencia digital apta para la clasificación automática mediante modelos de Inteligencia Artificial.
 
 \subsection{Objetivos del Proyecto}
-Para llevar a cabo esta propuesta y articular la teoría de PDS con la inteligencia operativa de rescate en la plataforma USAR V2.1, se plantearon los siguientes objetivos:
-\begin{enumerate}
-    \item \textbf{Caracterizar las señales sísmico-acústicas:} Analizar las ondas captadas en estructuras colapsadas según sus propiedades físicas, estadísticas y energéticas en ventanas de observación finitas de $4.0\text{ s}$.
-    \item \textbf{Diseñar y validar la cadena de conversión analógico-digital (A/D):} Establecer los parámetros de los bloques de muestreo (\textit{Sampler}), cuantificación (\textit{Quantizer}) y codificación (\textit{Coder}), validando el cumplimiento del Criterio de Nyquist-Shannon ($f_s = 16\text{ kHz}$) y el acotamiento del error de cuantificación a $16\text{ bits}$ PCM con ruido aditivo de \textit{dither}.
-    \item \textbf{Implementar el acondicionamiento digital y la síntesis estocástica (Fase 1):} Desarrollar las ecuaciones en diferencias y operaciones discretas para el filtrado IIR Butterworth de fase cero (\texttt{filtfilt}), la simulación de oclusión estructural y la generación procedimental de impactos rítmicos en código Morse bajo esquemas de piscinas disjuntas (\textit{Disjoint Pools}).
-    \item \textbf{Desarrollar el motor de extracción en GPU y el clasificador neuronal (Fase 2):} Entrenar y validar una arquitectura híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}) que fusione descriptores físicos globales con espectrogramas Mel para discriminar cuatro clases operativas (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).
-    \item \textbf{Verificar gráficamente y gobernar el despliegue en producción:} Demostrar visualmente la preservación de la alineación temporal de los impactos e implementar un sistema automatizado de control de calidad (\textit{Checkpointing}) que prevenga regresiones del modelo en las estaciones de rescate de campo.
-\end{enumerate}
 
-\subsection{Alcance, Metodología e Impacto en la Toma de Decisiones (Business Intelligence)}
-El alcance de esta memoria abarca el flujo completo de ingeniería de datos acústicos, procesamiento de señales y modelado predictivo del sistema USAR V2.1. Desde la perspectiva de \textit{IA \& Data Science for Business}, el proyecto transforma flujos de datos acústicos no estructurados y altamente ruidosos en indicadores accionables en tiempo real para los comandantes de incidentes y brigadas de rescate. En un colapso estructural, el tiempo y los recursos humanos y mecánicos son estrictamente limitados; una falsa alarma implica detener excavaciones críticas o arriesgar personal en estructuras inestables, mientras que un falso negativo compromete la vida de una víctima atrapada.
-
-Para responder a esta exigencia operativa, se adoptó una metodología experimental dividida en dos fases secuenciales:
+\subsubsection{Objetivo General}
+Desarrollar e implementar el sistema AURA 5 para la detección acústica no invasiva de sobrevivientes en estructuras colapsadas mediante el procesamiento digital de señales piezoeléctricas de contacto y una arquitectura neuronal híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}).
+\subsubsection{Objetivos Específicos}
 \begin{itemize}
-    \item \textbf{Fase 1 (Ingesta, Preprocesamiento Físico y Síntesis Estocástica):} Se auditaron las grabaciones reales de la Zona Cero mediante la Transformada de Hilbert, el estimador de frecuencia fundamental YIN y el método de Welch para extraer la verdad base (\textit{ground truth}). A la par, se procesaron múltiples repositorios externos (\texttt{voces\_espanol}, \texttt{gritos}, \texttt{sonidos\_perros\_gatos}, \texttt{urban\_sound} y \texttt{esr\_50}) aplicando filtros de oclusión de mampostería ($1000\text{ Hz}$), respuesta de hardware AD21P ($150\text{--}7500\text{ Hz}$) y estandarización temporal a $4.0\text{ s}$. Para corregir el desbalance de la clase prioritaria \texttt{Target\_Rhythmic}, se implementó un generador estocástico de impactos en código Morse libre de fuga de datos (\textit{Disjoint Pools}) y una compuerta de auditoría visual supervisada (\textit{Human-in-the-Loop}).
-    \item \textbf{Fase 2 (Extracción Vectorizada en GPU, Aprendizaje Profundo y Gobernanza):} Se implementó un particionador híbrido que combina el enrutamiento estricto de piscinas disjuntas con \texttt{StratifiedGroupKFold} para evitar que fragmentos de una misma grabación compartan conjuntos de entrenamiento y validación. Posteriormente, se diseñó un cargador ligero en CPU (\texttt{USARDatasetLight}) acoplado a un extractor de características vectorizado en GPU (\texttt{USARFeatureExtractorGPU}) que alimenta simultáneamente descriptores físicos globales (rama \textit{Wide}) y espectrogramas log-Mel con normalización física fija (rama \textit{Deep}) hacia el modelo \texttt{USARWideDeepModel}, cerrando el ciclo con un módulo automatizado de promoción a producción.
+    \item Procesar y digitalizar las señales sísmico-acústicas captadas por el transductor piezoeléctrico HIKMICRO AD21P ($150\text{--}7500\text{ Hz}$) y los repositorios complementarios, aplicando filtrado digital y simulación de oclusión estructural.
+    \item Identificar y caracterizar las variables físicas, la concentración de energía espectral y los tiempos de amortiguamiento de los impactos reales en la Zona Cero mediante un Análisis Exploratorio de Datos (EDA) fundamentado en la Transformada de Hilbert, el estimador YIN y el método de Welch.
+    \item Generar un conjunto de datos estocástico de patrones rítmicos de auxilio en código Morse a partir de los parámetros físicos obtenidos en el análisis exploratorio.
+    \item Evaluar y entrenar una arquitectura neuronal híbrida CRNN \textit{Wide \& Deep} que integre descriptores físicos globales en tiempo discreto y espectrogramas de Mel para clasificar cuatro categorías (\texttt{Noise\_General}, \texttt{Target\_Animal}, \texttt{Target\_Rhythmic} y \texttt{Target\_Voice}).
+    \item Validar el desempeño experimental del sistema mediante la verificación gráfica de las etapas de acondicionamiento digital.
+\end{itemize}
+
+\subsection{Alcance y Metodología}
+El alcance de esta memoria abarca desde el procesamiento digital de señales hasta el modelado del sistema AURA 5. %`Desde la perspectiva de \textit{IA \& Data Science for Business}, el proyecto transforma tensores altamente ruidosos en indicadores para los comandantes de incidentes y brigadas de rescate. % En un colapso estructural, el tiempo y los recursos humanos y mecánicos son limitados; una falsa alarma implica detener excavaciones críticas o arriesgar personal en estructuras inestables, mientras que un falso negativo compromete la vida de una víctima atrapada.
+
+Se utilizó la siguiente metodología dividida en dos fases secuenciales:
+\begin{itemize}
+    \item \textbf{Fase 1 (Ingesta, Preprocesamiento Físico y Generación Estocástica):} Se estudiaron las grabaciones reales de la Zona Cero mediante la Transformada de Hilbert, el estimador de frecuencia fundamental YIN y el método de Welch para extraer la verdad base (\textit{ground truth}). A la par, se procesaron múltiples repositorios externos (\texttt{voces\_espanol}, \texttt{gritos}, \texttt{sonidos\_perros\_gatos}, \texttt{urban\_sound} y \texttt{esr\_50}) aplicando filtros de oclusión de mampostería ($1000\text{ Hz}$), respuesta de hardware AD21P ($150\text{--}7500\text{ Hz}$) y estandarización temporal a $4.0\text{ s}$. Para corregir el desbalance de la clase prioritaria \texttt{Target\_Rhythmic}, se implementó un generador estocástico de impactos en código Morse.
+    \item \textbf{Fase 2 (Entrenamiento y validación del modelo híbrido):} Se implementó \texttt{StratifiedGroupKFold} para evitar que fragmentos de una misma grabación compartan conjuntos de entrenamiento y validación. Posteriormente, se diseñó un cargador ligero en CPU (\texttt{USARDatasetLight}) acoplado a un extractor de características vectorizado en GPU (\texttt{USARFeatureExtractorGPU}) que alimenta simultáneamente descriptores físicos globales (rama \textit{Wide}) y espectrogramas log-Mel con normalización física fija (rama \textit{Deep}) hacia el modelo \texttt{USARWideDeepModel}.
 \end{itemize}
 
 % =========================================================================
 % 2. ESTADO DEL ARTE
 % =========================================================================
-\section{ESTADO DEL ARTE: Exploración Acústica Pasiva y Redes Híbridas en Rescate Urbano}
+\section{ESTADO DEL ARTE}
 
 \subsection{Tecnologías de Detección de Vida Bajo Escombros y Limitaciones Actuales}
 En el ámbito de la Búsqueda y Rescate Urbano (USAR), las tecnologías empleadas para localizar víctimas atrapadas se dividen tradicionalmente en sistemas ópticos (cámaras endoscópicas y termográficas), radares de penetración terrestre de banda ultraancha (UWB) y sistemas electroacústicos de escucha aérea. Sin embargo, en colapsos de mampostería densa y concreto armado, el polvo en suspensión, la opacidad del material y los múltiples planos de fractura anulan la visibilidad óptica y degradan severamente la penetración de las ondas electromagnéticas. Asimismo, aunque las cámaras acústicas de arreglo de micrófonos (como la HIKMICRO AI56) resultan útiles para mapear fuentes sonoras en la superficie, los micrófonos aéreos convencionales sufren pérdidas por reflexión superiores al $99\%$ al intentar captar sonidos subterráneos debido al severo desacople de impedancia acústica en la interfaz aire-hormigón.
 
-Por otra parte, en la literatura reciente de clasificación automática de audio ambiental mediante Aprendizaje Profundo, las Redes Neuronales Convolucionales bidimensionales (CNN2D) aplicadas sobre espectrogramas Mel han demostrado un alto rendimiento en entornos urbanos abiertos (evaluadas sobre conjuntos de datos como \textit{UrbanSound8K} o \textit{ESC-50}). No obstante, cuando estos enfoques estándar se trasladan a la detección de vida en la Zona Cero, presentan tres limitaciones críticas:
-\begin{enumerate}
-    \item \textbf{Amplificación de ruido por normalización relativa:} Los pipelines convencionales suelen aplicar normalizaciones estadísticas por muestra (\textit{Min-Max} o estandarización \textit{Z-score}) a cada espectrograma individual. En ventanas donde solo existe silencio o siseo electrónico del preamplificador, el escalado relativo eleva dicho ruido térmico hasta el máximo de la escala, induciendo falsos positivos frente al clasificador.
-    \item \textbf{Pérdida de coherencia temporal en patrones rítmicos:} Las arquitecturas puramente convolucionales sumadas a capas de agrupación global (\textit{Global Average Pooling}) diluyen la secuencia temporal de largo alcance necesaria para distinguir una cadencia intencional de golpes humanos (p. ej., código Morse) frente a derrumbes o impactos fortuitos de maquinaria.
-    \item \textbf{Fuga de datos (\textit{Data Leakage}) por ruido de fondo y segmentación:} Al aumentar datos mezclando señales limpias con pistas de ruido ambiental o al dividir audios largos en ventanas de corta duración, las particiones aleatorias simples suelen enviar fragmentos con la misma pista de ruido de fondo o del mismo evento vocal tanto a entrenamiento como a validación, inflando artificialmente las métricas de laboratorio.
-\end{enumerate}
-
-El sistema USAR V2.1 supera estas barreras integrando transducción piezoeléctrica de contacto, filtrado digital de fase cero, normalización física absoluta anclada al piso de \textit{dither} del convertidor A/D ($-80\text{ dBFS}$), aislamiento estricto de datos mediante \textit{Disjoint Pools} y una arquitectura neuronal híbrida \textit{Wide \& Deep} (CNN2D + GRU + MLP).
-
-\subsection{Paradigma Estrictamente Pasivo: Ausencia de la Etapa de Conversión D/A}
-En los sistemas de exploración activa, tales como el sonar o la ecografía ultrasónica, es necesario incorporar conversores Digital-Analógicos (D/A) y filtros de reconstrucción para emitir pulsos de excitación periódicos hacia el medio físico. Por el contrario, el sistema USAR V2.1 fue desarrollado bajo una filosofía de operación estrictamente pasiva (de solo escucha) para evitar la inyección de vibraciones mecánicas artificiales que comprometan la estabilidad de estructuras con riesgo de derrumbe inminente.
+\subsection{Enfoque Pasivo: Ausencia de la Etapa de Conversión D/A}
+En los sistemas de exploración activa, tales como el sonar o la ecografía ultrasónica, es necesario incorporar conversores Digital-Analógicos (D/A) y filtros de reconstrucción para emitir pulsos de excitación periódicos hacia el medio físico. Por el contrario, el sistema AURA 5 fue desarrollado bajo una filosofía de operación estrictamente pasiva (de solo escucha) para evitar la inyección de vibraciones mecánicas artificiales que comprometan la estabilidad de estructuras con riesgo de derrumbe.
 
 Bajo esta configuración, el transductor piezoeléctrico HIKMICRO AD21P actúa de forma exclusiva como un sensor mecano-acústico de entrada, lo que elimina por completo la necesidad de un módulo de conversión D/A o de circuitos de emisión activa en el diagrama de bloques del hardware. Además de proteger la integridad física de la estructura colapsada, la omisión de la etapa de emisión optimiza la autonomía energética de la estación portátil de la brigada y preserva el sigilo acústico necesario para aislar las micro-emisiones de las víctimas sin contaminar el canal elástico de la mampostería.
 
 % =========================================================================
 % 3. DESARROLLO
 % =========================================================================
-\section{DESARROLLO: Pipeline de PDS, Generación Estocástica y Arquitectura CRNN}
+\section{DESARROLLO DEL SISTEMA AURA 5}
 
 \subsection{Funciones Discretas, Continuas y Propiedades en la Conversión A/D}
 
 \subsubsection{Clasificación Física y Parámetros Operativos}
-La señal analógica $x_a(t)$ captada en el escenario de rescate proviene de las ondas elásticas de presión y aceleración mecánica que se propagan a través de la mampostería y el concreto armado colapsado. Estas oscilaciones son generadas por emisiones vocales o por impactos percusivos intencionales de las víctimas atrapadas, sufriendo una fuerte atenuación al cruzar el medio poroso. Debido a la densidad y viscosidad de los escombros, la estructura se comporta físicamente como un filtro pasa-bajo natural que absorbe las componentes de alta frecuencia, restringiendo el ancho de banda efectivo de las señales útiles de vida a una frecuencia de corte superior aproximada de $1000\text{ Hz}$ antes de llegar al punto de contacto con el sensor.
+La señal analógica $x_a(t)$ captada en el escenario de rescate proviene de las ondas elásticas de presión y aceleración mecánica que se propagan a través de la mampostería y el concreto armado colapsado. Estas oscilaciones son generadas por emisiones vocales o por impactos percusivos intencionales de las víctimas atrapadas, sufriendo una fuerte atenuación al cruzar el medio. Debido a la densidad y viscosidad de los escombros, la estructura se comporta físicamente como un filtro pasa-bajo natural que absorbe las componentes de alta frecuencia, restringiendo el ancho de banda efectivo de las señales útiles de vida a una frecuencia de corte superior aproximada de $1000\text{ Hz}$ antes de llegar al punto de contacto con el sensor.
 
 Para modelar matemáticamente estos eventos sísmico-acústicos en el dominio discreto, el sistema utiliza tres secuencias elementales de PDS \cite{Oppenheim}: el impulso unitario $\delta[n]$ (definido como $\delta[n]=1$ para $n=0$ y $0$ para $n \neq 0$), el escalón unitario $u[n] = \sum_{k=-\infty}^{n} \delta[k]$ (necesario para establecer la causalidad temporal de la señal en $n \ge 0$), y la secuencia exponencial decreciente $a^n u[n]$, la cual permitió describir la tasa de disipación de energía elástica dentro de la estructura.
 
@@ -266,7 +265,7 @@ El proceso de redondeo al nivel más cercano introduce un error de cuantificaci�
     \sigma_e = \frac{\Delta}{\sqrt{12}} \approx 8.81 \times 10^{-6} \text{ V}
 \end{equation}
 
-Lo anterior equivale a una potencia de error o varianza de $\sigma_e^2 = \frac{\Delta^2}{12} \approx 7.76 \times 10^{-11} \text{ V}^2$ ($-98.09\text{ dBFS}$), proporcionando una Relación Señal a Ruido de Cuantificación máxima teórica ($\text{SNR}_Q = 6.02 B + 1.76$) de $98.08 \text{ dB}$ para una excursión sinusoidal a escala completa. Asimismo, se consideró el piso de estática propio del hardware en $-80 \text{ dBFS}$ ($\sigma = 1 \times 10^{-4}\text{ V}$) como una señal de ruido aditivo de \textit{dither} natural; aunque este nivel fija el piso de ruido instrumental por encima de $\sigma_e$, su presencia es importante para garantizar la descorrelación del error $e_q[n]$ respecto a la señal de entrada y linealizar los escalones inferiores del cuantificador, asegurando así que las micro-emisiones de auxilio no sufran distorsión armónica ni queden truncadas en el cero digital.
+Lo anterior equivale a una potencia de error o varianza de $\sigma_e^2 = \frac{\Delta^2}{12} \approx 7.76 \times 10^{-11} \text{ V}^2$ ($-98.09\text{ dBFS}$), proporcionando una Relación Señal a Ruido de Cuantificación máxima teórica ($\text{SNR}_Q = 6.02 B + 1.76$) de $98.08 \text{ dB}$ para escala completa. Asimismo, se consideró el piso de estática propio del hardware en $-80 \text{ dBFS}$ ($\sigma = 1 \times 10^{-4}\text{ V}$) como una señal de ruido aditivo de \textit{dither} natural; aunque este nivel fija el piso de ruido instrumental por encima de $\sigma_e$, su presencia es importante para garantizar la descorrelación del error $e_q[n]$ respecto a la señal de entrada y linealizar los escalones inferiores del cuantificador, asegurando así que las micro-emisiones de auxilio no sufran distorsión armónica ni queden truncadas en el cero digital.
 
 \subsubsection{Desplazamiento Temporal: Encuadre y \textit{Crossfade}}
 Con la señal digitalizada, se aplicaron operaciones sobre la variable independiente $n$ para estructurar los bloques de análisis espectro-temporal. Específicamente, se utilizó la propiedad de desplazamiento temporal $x[n - n_0]$ durante la fase de encuadre (\textit{framing}) con el fin de dividir cada registro de $N = 64\,000$ muestras ($4.0\text{ s}$) en un conjunto de $M$ micro-ventanas solapadas mediante la expresión $x_m[n] = x[n + m H] \cdot w[n]$, donde $m \in \{0, 1, \dots, M-1\}$ identifica el índice de la trama y $n \in \{0, 1, \dots, N_w-1\}$ representa el índice temporal local. Cada segmento se configuró con una longitud de $N_w = 400$ muestras ($25\text{ ms}$) y un desplazamiento o salto de $H = 160$ muestras ($10\text{ ms}$), logrando un solapamiento del $60\%$ que evita la pérdida de energía en los bordes de los impactos.
@@ -296,14 +295,14 @@ Para solucionar este problema, se implementó el algoritmo de filtrado bidirecci
 
 Dado que el término $|H(e^{j\Omega})|^2$ es estrictamente real y no negativo para todo $\Omega$, la fase total del sistema se anula ($\phi_{\text{total}}(\Omega) = 0$) y se duplica la pendiente de atenuación efectiva en las bandas de rechazo (con una caída de $-6.02\text{ dB}$ en las frecuencias de corte), logrando un retardo de grupo idénticamente cero ($\tau_g(\Omega) = 0$) que preserva intacto el instante de ocurrencia $n_0$ de cada impacto. Cabe destacar que esta operación no causal de inversión temporal es físicamente realizable dentro de la arquitectura propuesta debido a que el procesamiento se ejecuta sobre ventanas finitas almacenadas en memoria de $T_w = 4.0\text{ s}$ ($N = 64\,000$ muestras), garantizando así la estabilidad BIBO en ambas pasadas de filtrado.
 
-\subsection{Fase 1: Ingesta, Preprocesamiento Físico y Generación Estocástica de Impactos}
+\subsection{Fase 1: Ingesta, Preprocesamiento y Generación de Datos}
 
 \subsubsection{Lógica Delta, Enrutador de Hardware y Filtro de Oclusión}
 Con el propósito de unificar grabaciones reales de terreno (\texttt{zona\_cero}) con repositorios externos de voces humanas (\texttt{voces\_espanol}, \texttt{gritos}), fauna (\texttt{sonidos\_perros\_gatos}) y ruido urbano/ambiental (\texttt{urban\_sound}, \texttt{esr\_50}), el orquestador de la Fase 1 incorpora tres módulos de acondicionamiento físico y eficiencia computacional:
 \begin{enumerate}
     \item \textbf{Lógica Delta de Caché (\texttt{es\_audio\_nuevo}):} Antes de procesar cualquier archivo, el sistema escanea el directorio de destino verificando si ya existen tensores segmentados derivados del mismo nombre raíz (\texttt{stem}). Esto evita recomputar horas de audio previamente acondicionadas ante interrupciones o ingestas incrementales en caliente.
     \item \textbf{Enrutador Condicional de Hardware (\texttt{es\_dataset\_zona\_cero}):} Evalúa el metadato de origen de cada pista. Si el audio proviene directamente del sensor HIKMICRO AD21P en la Zona Cero, se omite la simulación física de canal para evitar un doble filtrado o sobre-atenuación. Si proviene de fuentes externas limpias, el flujo se desvía hacia la cadena de emulación estructural.
-    \item \textbf{Simulación de Oclusión y Respuesta AD21P (\texttt{aplicar\_filtro\_oclusion} y \texttt{aplicar\_filtro\_ad21p}):} Las pistas externas atraviesan primero un filtro IIR Butterworth pasa-bajo de 4.º orden de fase cero con frecuencia de corte en $f_c = 1000\text{ Hz}$ (en doble precisión \texttt{float64} con salvaguarda \textit{anti-clipping}) para emular la absorción de altas frecuencias por los escombros de concreto armado, seguido del filtro pasa-banda de 4.º orden ($150\text{--}7500\text{ Hz}$) que modela la respuesta mecano-acústica del transductor AD21P.
+    \item \textbf{Simulación de Oclusión y Respuesta AD21P} (\texttt{aplicar\_filtro\_oclusion} y \texttt{aplicar\_filtro\_ad21p}): Las pistas externas atraviesan primero un filtro IIR Butterworth pasa-bajo de 4.º orden de fase cero con frecuencia de corte en $f_c = 1000\text{ Hz}$ (en doble precisión \texttt{float64} con salvaguarda \textit{anti-clipping}) para emular la absorción de altas frecuencias por los escombros de concreto armado, seguido del filtro pasa-banda de 4.º orden ($150\text{--}7500\text{ Hz}$) que modela la respuesta mecano-acústica del transductor AD21P.
     \item \textbf{Estandarización Temporal Vectorizada:} Los registros largos ($\ge 4.0\text{ s}$) se dividen en ventanas contiguas de $64\,000$ muestras mediante reestructuración matricial directa en memoria (\texttt{.reshape(n\_windows, window\_size)}), procesando únicamente las colas residuales $\ge 1.0\text{ s}$ mediante \texttt{padding\_por\_crossfade} y descartando fragmentos menores para evitar falsas detecciones por falta de soporte espectral.
 \end{enumerate}
 
@@ -318,32 +317,32 @@ Una vez extraída la envolvente, se localizó el pico máximo de ataque $A_{\max
 \subsubsection{Modelado de Impactos, Constancia de Material y Piscinas Disjuntas}
 Debido a la limitada disponibilidad de grabaciones reales de víctimas atrapadas en comparación con los registros de ruido ambiental, se implementó un calculador dinámico de déficit (\texttt{calcular\_muestras\_objetivo\_balanceo}) junto con un motor de generación estocástica en tiempo discreto capaz de reproducir patrones de auxilio en código Morse (\texttt{SOS}, \texttt{HELP}, \texttt{OK}, \texttt{USAR}, \texttt{TEST}, \texttt{S}, \texttt{O}, \texttt{H}, \texttt{V}).
 
-Para asegurar que los audios generados respeten la física del medio sólido y no induzcan sesgos psicoacústicos en la red neuronal (evitando el ``efecto xilófono'' de cambiar de material entre golpes sucesivos), se fijaron constantes la frecuencia de resonancia $f_0$ y el coeficiente de amortiguamiento $\beta = \frac{\ln(100)}{t_{\text{thud}}}$ dentro de cada ventana de $4.0\text{ s}$. Asimismo, con un $25\%$ de probabilidad estocástica se modela un régimen de alta atenuación estructural (impactos secos con $t_{\text{thud}} \in [0.43, \, 15.0]\text{ ms}$ en concreto masivo compactado), mientras que el $75\%$ restante sigue la reverberación elástica normal de la mampostería. Bajo este esquema, cada golpe individual se modeló sumando una componente sinusoidal amortiguada de resonancia estructural (\textit{Thud}) y una ráfaga transitoria de ataque de banda ancha (\textit{Crack}):
+Para asegurar que los audios generados respeten la física del medio sólido y no induzcan sesgos psicoacústicos en la red neuronal (evitando el efecto xilófono de cambiar de material entre golpes sucesivos), se fijaron constantes la frecuencia de resonancia $f_0$ y el coeficiente de amortiguamiento $\beta = \frac{\ln(100)}{t_{\text{thud}}}$ dentro de cada ventana de $4.0\text{ s}$. Asimismo, con un $25\%$ de probabilidad estocástica se modela un régimen de alta atenuación estructural (impactos secos con $t_{\text{thud}} \in [0.43, \, 15.0]\text{ ms}$ en concreto masivo compactado), mientras que el $75\%$ restante sigue la reverberación elástica normal de la mampostería. Bajo este esquema, cada golpe individual se modeló sumando una componente sinusoidal amortiguada de resonancia estructural (\textit{Thud}) y una ráfaga transitoria de ataque de banda ancha (\textit{Crack}):
 \begin{equation}
     s_{\text{imp}}[n] = 0.7 \sin\left(2\pi \frac{f_0}{f_s} n\right) e^{-\beta n T_s} + 0.3 \, w_c[n] e^{-\gamma n T_s}
 \end{equation}
 donde $w_c[n] \sim \mathcal{N}(0, 1)$ representa una secuencia estocástica de ruido blanco gaussiano y $\gamma \gg \beta$ constituye la constante de extinción rápida del transitorio de contacto inicial, escalando la amplitud de cada golpe de forma independiente para reflejar la variabilidad biomecánica y el agotamiento físico del sobreviviente.
 
-Posteriormente, para simular el comportamiento motor de una persona agotada bajo los escombros, se introdujo una variación gaussiana (\textit{jitter} con $\sigma = 0.3$) en los intervalos de tiempo entre impactos (\textit{onsets}), restringiendo la cadencia máxima al límite fisiológico de $12.5\text{ golpes/s}$ ($\Delta t_{\min} = 80\text{ ms}$) y asegurando un mínimo de $3$ impactos por ventana con un margen libre de $150\text{ ms}$ antes del borde final para no truncar la cola de reverberación. Una vez generado el lienzo limpio $s[n]$ y filtrado por la respuesta del sensor AD21P y de oclusión, este se mezcló con pistas reales de ruido de la Zona Cero $r[n]$ previamente separadas en directorios aislados (\textit{Disjoint Pools} al $80\%$ para \texttt{/train} y $20\%$ para \texttt{/val}), paso indispensable para evitar la fuga de datos (\textit{data leakage}). La mezcla aditiva se realizó ajustando la ganancia del ruido mediante el factor $\alpha_{\text{noise}}$ para imponer una Relación Señal a Ruido ($\text{SNR}_{\text{dB}} \sim \mathcal{N}(4.60, 20^2)\text{ dB}$) altamente exigente:
+Posteriormente, para simular el comportamiento motor de una persona agotada bajo los escombros, se introdujo una variación gaussiana (\textit{jitter} con $\sigma = 0.3$) en los intervalos de tiempo entre impactos (\textit{onsets}), restringiendo la cadencia máxima al límite fisiológico de $12.5\text{ golpes/s}$ ($\Delta t_{\min} = 80\text{ ms}$) y asegurando un mínimo de $3$ impactos por ventana con un margen libre de $150\text{ ms}$ antes del borde final para no truncar la cola de reverberación. Una vez generado el lienzo limpio $s[n]$ y filtrado por la respuesta del sensor AD21P y de oclusión, este se mezcló con pistas reales de ruido de la Zona Cero $r[n]$ previamente separadas en directorios aislados (\textit{Disjoint Pools} al $80\%$ para \texttt{/train} y $20\%$ para \texttt{/val}), para evitar la fuga de datos (\textit{data leakage}). La mezcla aditiva se realizó ajustando la ganancia del ruido mediante el factor $\alpha_{\text{noise}}$ para imponer una Relación Señal a Ruido ($\text{SNR}_{\text{dB}} \sim \mathcal{N}(4.60, 20^2)\text{ dB}$):
 \begin{equation}
     \alpha_{\text{noise}} = \frac{\text{RMS}(s[n])}{\text{RMS}(r[n]) \cdot 10^{\text{SNR}_{\text{dB}} / 20}}
 \end{equation}
 
-Finalmente, todos los fragmentos atraviesan la inyección de estática electrónica ADC (\texttt{inyectar\_ruido\_estatico} con $\sigma = 10^{-4}\text{ V}$) y se serializan en disco bajo formato \texttt{PCM\_16}.
+Finalmente, todos los fragmentos atraviesan la inyección de estática electrónica ADC (\texttt{inyectar\_ruido\_estatico} con $\sigma = 10^{-4}\text{ V}$) y se codifican en formato \texttt{PCM\_16}.
 
 \subsection{Fase 2: Extracción Vectorizada en GPU y Arquitectura Híbrida CRNN (\textit{Wide \& Deep})}
 
 \subsubsection{Partición Estratificada Híbrida e Ingesta Ligera con Relleno Circular}
-Al iniciar la Fase 2, el módulo de indexación (\texttt{parsear\_y\_unificar\_datasets}) escanea recursivamente el corpus preprocesado asignando cada muestra al mapa taxonómico de cuatro clases: \texttt{Noise\_General} ($0$), \texttt{Target\_Animal} ($1$), \texttt{Target\_Rhythmic} ($2$) y \texttt{Target\_Voice} ($3$). A continuación, la función \texttt{dividir\_datos\_estratificados} ejecuta una partición híbrida en dos etapas para blindar el experimento contra cualquier contaminación entre entrenamiento y validación:
+Al iniciar la Fase 2, el módulo de indexación (\texttt{parsear\_y\_unificar\_datasets}) escanea recursivamente el dataset preprocesado asignando cada muestra al mapa de cuatro clases: \texttt{Noise\_General} ($0$), \texttt{Target\_Animal} ($1$), \texttt{Target\_Rhythmic} ($2$) y \texttt{Target\_Voice} ($3$). A continuación, la función \texttt{dividir\_datos\_estratificados} ejecuta una partición híbrida en dos etapas para blindar el experimento contra cualquier contaminación entre entrenamiento y validación:
 \begin{itemize}
-    \item \textbf{Fase A (Enrutamiento Estricto de Piscinas Disjuntas):} Detecta mediante expresiones regulares las muestras provenientes de los subdirectorios aislados \texttt{/train} y \texttt{/val} (o \texttt{/test}) y respeta su asignación física de forma incondicional.
-    \item \textbf{Fase B (Agrupación Estratificada por Evento Raíz):} Para los registros restantes, extrae el identificador base del archivo original (removiendo sufijos de segmentación como \texttt{\_part0}, \texttt{\_part1}) y aplica \texttt{StratifiedGroupKFold}. Esto garantiza que todos los fragmentos derivados de un mismo evento acústico permanezcan exclusivamente en entrenamiento o en validación, manteniendo intacta la proporción de clases.
+    \item \textbf{Fase A (Enrutamiento en directorios separados):} Detecta mediante expresiones regulares las muestras provenientes de los subdirectorios aislados \texttt{/train} y \texttt{/val}.
+    \item \textbf{Fase B (Agrupación Estratificada por Origen del dato):} Para los registros restantes, extrae el identificador base del archivo original (removiendo sufijos de segmentación como \texttt{\_part0}, \texttt{\_part1}) y aplica \texttt{StratifiedGroupKFold}. Esto garantiza que todos los fragmentos derivados de un mismo evento acústico permanezcan exclusivamente en entrenamiento o en validación, manteniendo intacta la proporción de clases.
 \end{itemize}
 
 Durante el entrenamiento, la clase \texttt{USARDatasetLight} delega en la CPU únicamente la lectura de disco, el aseguramiento de longitud exacta ($N = 64\,000$) mediante relleno circular (\textit{wrap padding}, $x_{\text{pad}}[n] = x[n \bmod L]$, que mantiene la coherencia de fase y el piso de ruido continuo sin introducir ceros artificiales) y una aumentación estocástica de volumen ($\text{factor} \sim \mathcal{U}(0.8, 1.2)$ con normalización \textit{anti-clipping}), filtrando dinámicamente posibles lecturas fallidas de disco mediante \texttt{usardataset\_collate\_fn}.
 
 \subsubsection{Descriptores en Tiempo Discreto y Normalización Física en GPU}
-Para alimentar el modelo de aprendizaje profundo de forma eficiente, se utilizaron lotes de entrada de dimensión $[B, 64\,000]$; el módulo \texttt{USARFeatureExtractorGPU} ejecuta los cálculos de PDS directamente en la GPU bajo \texttt{@torch.no\_grad()} para generar dos ramas de características:
+Para alimentar el modelo de aprendizaje profundo, se utilizaron lotes de entrada de dimensión $[B, 64\,000]$; el módulo \texttt{USARFeatureExtractorGPU} ejecuta los cálculos de PDS directamente en la GPU bajo \texttt{@torch.no\_grad()} para generar dos ramas de características:
 
 \begin{enumerate}
     \item[1)] \textbf{Rama \textit{Wide} (Heurísticas Físicas Globales):} Se encarga de resumir el comportamiento estadístico de toda la ventana de $4.0\text{ s}$ en un vector $\mathbf{x}_{\text{wide}} \in \mathbb{R}^3$ conformado por: 
@@ -363,7 +362,7 @@ Para alimentar el modelo de aprendizaje profundo de forma eficiente, se utilizar
         \bar{C}_{\text{norm}} = \frac{1}{f_N \cdot M} \sum_{m=0}^{M-1} \frac{\sum_{k=0}^{K-1} f[k] \, |X[m, k]|}{\sum_{k=0}^{K-1} |X[m, k]| + \epsilon}
     \end{equation}
 
-    \item[2)] \textbf{Rama \textit{Deep} (Representación Tiempo-Frecuencia):} Paralelamente, se transforma la señal al dominio tiempo-frecuencia empleando un banco de $128$ filtros triangulares en escala Mel dentro de la banda de $150$ a $7500\text{ Hz}$, expresando su potencia logarítmica para cada banda Mel $b \in \{0, \dots, 127\}$ y trama temporal $m \in \{0, \dots, M-1\}$ mediante $S_{\text{dB}}[b, m] = 10\log_{10}(S_{\text{Mel}}[b, m])$. En lugar de aplicar un escalado relativo por muestra (\textit{Min-Max}), el cual elevaría el ruido térmico durante los intervalos de silencio provocando falsas alarmas, se implementó una normalización física fija referenciada al rango dinámico útil $[-80.0, \, 0.0]\text{ dBFS}$ (tomando $-40.0\text{ dBFS}$ como centro y semiancho de escala):
+    \item[2)] \textbf{Rama \textit{Deep} (Representación Tiempo-Frecuencia):} Paralelamente, se transforma la señal al dominio tiempo-frecuencia empleando un banco de $128$ filtros triangulares en escala Mel dentro de la banda de $150$ a $7500\text{ Hz}$, expresando su potencia logarítmica para cada banda Mel $b \in \{0, \dots, 127\}$ y trama temporal $m \in \{0, \dots, M-1\}$ mediante $S_{\text{dB}}[b, m] = 10\log_{10}(S_{\text{Mel}}[b, m])$. Se implementó una normalización física fija referenciada al rango dinámico útil $[-80.0, \, 0.0]\text{ dBFS}$ (tomando $-40.0\text{ dBFS}$ como centro y semiancho de escala):
     \begin{equation}
         \tilde{S}[b, m] = \operatorname{clip}\left( \frac{S_{\text{dB}}[b, m] + 40.0}{40.0}, \, -1.0, \, +1.0 \right)
     \end{equation}
@@ -377,28 +376,83 @@ Una vez extraídas ambas representaciones, estas se procesan mediante la red hí
     \item[2)] \textbf{Proyección Física y Fusión (Rama \textit{Wide}):} Al mismo tiempo, el vector de descriptores globales $\mathbf{x}_{\text{wide}} \in \mathbb{R}^3$ se normaliza mediante \texttt{BatchNorm1d} y se proyecta a través de dos capas densas (\texttt{Linear(3, 16)} $\to$ \texttt{BatchNorm1d(16)} $\to$ \texttt{ReLU} $\to$ \texttt{Linear(16, 16)} $\to$ \texttt{ReLU}) hacia un espacio de dimensión $\mathbb{R}^{16}$. Finalmente, se concatenan las salidas de ambas ramas formando el vector unificado $\mathbf{z}_{\text{fus}} \in \mathbb{R}^{80}$, el cual atraviesa el cabezal clasificador (\texttt{Linear(80, 64)} $\to$ \texttt{BatchNorm1d(64)} $\to$ \texttt{ReLU} $\to$ \texttt{Dropout(0.3)} $\to$ \texttt{Linear(64, 4)}) entregando \textit{logits} puros para las 4 categorías operativas.
 \end{enumerate}
 
+
+Un aspecto fundamental de esta topología es su capacidad para modelar el audio como una \textbf{serie temporal que toma en cuenta el pasado}: las dos capas recurrentes GRU procesan secuencialmente los $101$ pasos temporales de la ventana de $4.0\text{ s}$, de modo que cada estado oculto $h_t$ retiene la memoria histórica de los impactos previos ($h_{t-1}, h_{t-2}, \dots$). Esto permite al sistema AURA 5 reconocer la cadencia estructurada de un mensaje en código Morse frente a derrumbes aislados, como se esquematiza en la Figura~\ref{fig:arquitectura_aura5}.
+
+\begin{figure}[htbp]
+    \centering
+    \IfFileExists{arquitectura_wide_deep.png}{%
+        \includegraphics[width=0.92\textwidth]{arquitectura_wide_deep.png}%
+    }{%
+        \IfFileExists{img_immune/arquitectura_wide_deep.png}{%
+            \includegraphics[width=0.92\textwidth]{img_immune/arquitectura_wide_deep.png}%
+        }{%
+            \fcolorbox{immuneAccent}{white}{\parbox[c][4.5cm][c]{0.90\textwidth}{\centering\textbf{[PLACEHOLDER: Diagrama de Arquitectura Híbrida Wide \& Deep (arquitectura\_wide\_deep.png)]}}}%
+        }%
+    }
+    \caption{Arquitectura del modelo híbrido CRNN \textit{Wide \& Deep} (\texttt{USARWideDeepModel}) e integración del motor DSP en GPU.}
+    \label{fig:arquitectura_aura5}
+\end{figure}
+
 Dado que el conjunto total de $65\,576$ tensores ($52\,417$ de entrenamiento y $13\,159$ de validación) presenta diferencias en la cantidad de muestras por categoría, la función \texttt{calcular\_pesos\_clase} determinó exclusivamente sobre el conjunto de entrenamiento los pesos de compensación inversamente proporcionales a la frecuencia de cada clase $N_c$ para ponderar la función de pérdida de Entropía Cruzada:
 \begin{equation}
     w_c = \frac{N_{\text{total}}}{C \cdot N_c} \implies \mathbf{w} = [2.686, \, 12.055, \, 0.366, \, 1.233]^T
 \end{equation}
 
-Finalmente, el pipeline integra un filtro de calidad de producción (\texttt{guardar\_modelo\_produccion}) que evalúa al término del entrenamiento si el mejor F1-Score Macro alcanzado supera la marca histórica almacenada en \texttt{produccion/registro\_produccion.json}. Solo cuando existe una mejora neta verificable se sobrescribe el archivo binario \texttt{produccion/modelo\_usar\_v2.pth} y se actualiza la auditoría JSON, impidiendo regresiones de desempeño en las estaciones tácticas de campo.
+Finalmente, el pipeline integra un filtro de calidad de producción (\texttt{guardar\_modelo\_produccion}) que evalúa al término del entrenamiento si el mejor F1-Score alcanzado supera la marca histórica almacenada en \texttt{produccion/registro\_produccion.json}. Solo cuando existe una mejora neta verificable se sobrescribe el archivo binario \texttt{produccion/modelo\_usar\_v2.pth} y se actualiza la auditoría JSON, impidiendo regresiones de desempeño.
 
 \subsection{Herramientas, Tecnologías e Infraestructura Computacional}
-El desarrollo, validación y despliegue del sistema USAR V2.1 se ejecutó sobre la siguiente infraestructura tecnológica:
+El desarrollo, validación y despliegue del sistema AURA 5 se ejecutó sobre la siguiente infraestructura tecnológica:
 \begin{itemize}
-    \item \textbf{Instrumentación Acústica y Hardware de Cómputo:} Transductor piezoeléctrico de contacto HIKMICRO AD21P ($150\text{--}7500\text{ Hz}$) acoplado a mampostería, cámara acústica superficial HIKMICRO AI56 para pruebas de contraste ambiental, y estación de trabajo equipada con procesador multinúcleo y unidad de procesamiento gráfico NVIDIA GeForce RTX 4060 ($8\text{ GB}$ VRAM) sobre arquitectura CUDA.
+    \item \textbf{Instrumentación Acústica y Hardware de Cómputo:} Transductor piezoeléctrico de contacto HIKMICRO AD21P ($150\text{--}7500\text{ Hz}$) acoplado a mampostería, cámara acústica superficial HIKMICRO AI56 para pruebas de contraste ambiental, y estación de trabajo equipada con procesador multinúcleo y unidad de procesamiento gráfico NVIDIA GeForce RTX 4060 ($8\text{ GB}$ VRAM).
     \item \textbf{Ecosistema de PDS y Análisis Exploratorio (Fase 1):} Python 3.10, \texttt{NumPy} y \texttt{Pandas} para álgebra vectorial e indexación tabular; \texttt{SciPy} (\texttt{scipy.signal}) para el diseño de filtros IIR Butterworth, filtrado bidireccional \texttt{filtfilt}, Transformada Discreta de Hilbert y estimación espectral de Welch; \texttt{Librosa} y \texttt{SoundFile} para el detector de transitorios, el estimador de frecuencia fundamental YIN y la exportación en \texttt{PCM\_16}; y \texttt{Matplotlib}/\texttt{Seaborn} junto con \texttt{concurrent.futures} para la generación paralela de paneles EDA.
-    \item \textbf{Ecosistema de Deep Learning y MLOps (Fase 2):} \texttt{PyTorch} y \texttt{TorchAudio} para la carga ligera en CPU (\texttt{USARDatasetLight}), el motor DSP vectorizado en GPU (\texttt{USARFeatureExtractorGPU}) y la red híbrida (\texttt{USARWideDeepModel}), integrados con \texttt{Scikit-Learn} para la partición agrupada (\texttt{StratifiedGroupKFold}) y la evaluación estricta mediante \texttt{f1\_score} Macro y \texttt{roc\_auc\_score} multiclase (\textit{One-vs-Rest}).
+    \item \textbf{Ecosistema de Deep Learning y MLOps (Fase 2):} \texttt{PyTorch} y \texttt{TorchAudio} para la carga ligera en CPU (\texttt{USARDatasetLight}), el motor DSP vectorizado en GPU (\texttt{USARFeatureExtractorGPU}) y la red híbrida (\texttt{USARWideDeepModel}), integrados con \texttt{Scikit-Learn} para la partición agrupada (\texttt{StratifiedGroupKFold}) y la evaluación mediante \texttt{f1\_score}.
 \end{itemize}
 
 % =========================================================================
 % 4. PRUEBAS Y RESULTADOS
 % =========================================================================
-\section{PRUEBAS Y RESULTADOS: Validación Física, Análisis Gráfico y Desempeño de la CRNN}
+\section{PRUEBAS EXPERIMENTALES Y RESULTADOS}
 
 \subsection{Validación Estadística: Verdad Base Real vs. Generación Estocástica PDS}
-Antes de proceder al entrenamiento neuronal, se ejecutó el protocolo de Análisis Exploratorio de Datos (EDA) comparando los estados antes (\texttt{antes\_fase\_1}) y después (\texttt{luego\_fase\_1}) del preprocesamiento físico, verificando en los paneles de Densidad Espectral de Potencia (Welch) la caída de energía a partir de la barrera de oclusión y la separabilidad en la Tasa de Cruces por Cero (ZCR) entre la fricción estructural y las señales biológicas, superando satisfactoriamente la compuerta de validación supervisada (\texttt{validar\_human\_in\_the\_loop}).
+Antes de proceder al entrenamiento neuronal, se compararon los estados antes (\texttt{antes\_fase\_1}) y después (\texttt{luego\_fase\_1}) del preprocesamiento de datos, verificando en los paneles de Densidad Espectral de Potencia (Welch) la caída de energía a partir de la barrera de oclusión y la separabilidad en la Tasa de Cruces por Cero (ZCR) entre la fricción estructural y las señales biológicas, superando satisfactoriamente la compuerta de validación supervisada (\texttt{validar\_human\_in\_the\_loop}), tal como se ilustra en los paneles de concentración de energía espectral de Welch y en la malla de espectrogramas de Mel de la Figura~\ref{fig:dashboards_eda}.
+\begin{figure}[htbp]
+    \centering
+    \IfFileExists{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png}{%
+        \includegraphics[width=0.88\textwidth]{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_estadisticas_GLOBAL.png}%
+    }{%
+        \IfFileExists{img_immune/dashboard_estadisticas_GLOBAL.png}{%
+            \includegraphics[width=0.88\textwidth]{img_immune/dashboard_estadisticas_GLOBAL.png}%
+        }{%
+            \fcolorbox{immuneGray}{white}{%
+                \parbox[c][3.6cm][c]{0.88\textwidth}{%
+                    \centering\textbf{[PLACEHOLDER: Concentración de Energía (Welch), ZCR y Balance]}\\
+                    {\small Archivo: \texttt{\detokenize{dashboard_estadisticas_GLOBAL.png}}}%
+                }%
+            }%
+        }%
+    }
+
+
+    \par\vspace{0.3cm}
+    \IfFileExists{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png}{%
+        \includegraphics[width=0.88\textwidth]{analisis_EDA/GLOBAL/antes_fase_1/CRUDO_dashboard_malla_GLOBAL.png}%
+    }{%
+        \IfFileExists{img_immune/dashboard_malla_GLOBAL.png}{%
+            \includegraphics[width=0.88\textwidth]{img_immune/dashboard_malla_GLOBAL.png}%
+        }{%
+            \fcolorbox{immuneGray}{white}{%
+                \parbox[c][3.6cm][c]{0.88\textwidth}{%
+                    \centering\textbf{[PLACEHOLDER: Malla de Espectrogramas de Mel por Clase]}\\
+                    {\small Archivo: \texttt{\detokenize{dashboard_malla_GLOBAL.png}}}%
+                }%
+            }%
+        }%
+    }
+
+    \caption{Auditoría visual del Análisis Exploratorio de Datos (EDA): Arriba, distribución de clases, separabilidad ZCR y concentración de energía espectral mediante el método de Welch. Abajo, firmas tiempo-frecuencia en espectrogramas de Mel ($150\text{--}7500\text{ Hz}$) para las 4 clases operativas.}
+    \label{fig:dashboards_eda}
+\end{figure}
 
 En la Tabla~\ref{tab:verdad_base} se presentan los resultados obtenidos al comparar los parámetros físicos medidos en las grabaciones reales de impactos de la Zona Cero frente a los $29\,953$ tensores sintéticos producidos por el algoritmo de generación estocástica en código Morse, verificando la correspondencia estadística y física entre ambos conjuntos.
 
@@ -437,8 +491,8 @@ donde $A$ corresponde a la amplitud máxima de ataque, $\beta$ representa el coe
     \IfFileExists{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig1_impacto_real0.png}{%
         \includegraphics[width=0.78\textwidth]{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig1_impacto_real0.png}%
     }{%
-        \IfFileExists{../LaTex_figuras/fig1_impacto_real0.png}{%
-            \includegraphics[width=0.78\textwidth]{../LaTex_figuras/fig1_impacto_real0.png}%
+        \IfFileExists{LaTex_figuras/fig1_impacto_real0.png}{%
+            \includegraphics[width=0.78\textwidth]{LaTex_figuras/fig1_impacto_real0.png}%
         }{%
             \fcolorbox{immuneGray}{white}{\parbox[c][5cm][c]{0.78\textwidth}{\centering\textbf{[Figura 1: fig1\_impacto\_real0.png]}}}%
         }%
@@ -447,14 +501,13 @@ donde $A$ corresponde a la amplitud máxima de ataque, $\beta$ representa el coe
     \label{fig:muestreo}
 \end{figure}
 
-\clearpage
 
 Una vez discretizada la señal $x_a(t)$, se evaluó el comportamiento de los bloques Cuantificador (\textit{Quantizer}) y Codificador (\textit{Coder}) a 16 bits PCM, cuyos resultados se presentan en la Figura~\ref{fig:cuantificacion}. En la gráfica superior se observa que la secuencia cuantificada $x_q[n]$ se superpone sobre la señal en punto flotante $x[n]$ sin diferencias apreciables a simple vista, producto de los $65\,536$ niveles disponibles. Asimismo, en la gráfica inferior se inspeccionó la secuencia de error $e_q[n] = x_q[n] - x[n]$, comprobando que las variaciones permanecen descorrelacionadas gracias al efecto de \textit{dither} natural y se mantienen estrictamente acotadas dentro de los límites teóricos $[-\Delta/2, +\Delta/2]$ ($\pm 1.52 \times 10^{-5}\text{ V}$ para $\Delta \approx 3.05 \times 10^{-5}\text{ V}$, con desviación estándar $\sigma_e \approx 8.81 \times 10^{-6}\text{ V}$).
 
 \begin{figure}[htbp]
     \centering
-    \IfFileExists{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig2_cuantificacion.png}{%
-        \includegraphics[width=0.78\textwidth]{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig2_cuantificacion.png}%
+    \IfFileExists{LaTex_figuras/fig2_cuantificacion.png}{%
+        \includegraphics[width=0.78\textwidth]{LaTex_figuras/fig2_cuantificacion.png}%
     }{%
         \IfFileExists{../LaTex_figuras/fig2_cuantificacion.png}{%
             \includegraphics[width=0.78\textwidth]{../LaTex_figuras/fig2_cuantificacion.png}%
@@ -470,8 +523,8 @@ Finalmente, en la Figura~\ref{fig:filtrado} se validó el desempeño del filtrad
 
 \begin{figure}[htbp]
     \centering
-    \IfFileExists{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig3_filtrado_fase_cero_out.png}{%
-        \includegraphics[width=0.78\textwidth]{../PDS_tarea_1_paper_academico_USAR/LaTex_figuras/fig3_filtrado_fase_cero_out.png}%
+    \IfFileExists{LaTex_figuras/fig3_filtrado_fase_cero_out.png}{%
+        \includegraphics[width=0.78\textwidth]{LaTex_figuras/fig3_filtrado_fase_cero_out.png}%
     }{%
         \IfFileExists{../LaTex_figuras/fig3_filtrado_fase_cero_out.png}{%
             \includegraphics[width=0.78\textwidth]{../LaTex_figuras/fig3_filtrado_fase_cero_out.png}%
@@ -483,10 +536,10 @@ Finalmente, en la Figura~\ref{fig:filtrado} se validó el desempeño del filtrad
     \label{fig:filtrado}
 \end{figure}
 
-\clearpage
+
 
 \subsection{Desempeño Experimental del Pipeline Integrado y Evolución por Épocas}
-Para verificar y validar el comportamiento de la arquitectura propuesta, se entrenó el modelo \texttt{USARWideDeepModel} durante $20$ épocas en una GPU NVIDIA GeForce RTX 4060 empleando el optimizador Adam ($\text{lr} = 10^{-3}$, decaimiento de pesos de $10^{-4}$ y lotes de $B = 64$). Como se observa en la Tabla~\ref{tab:resultados_crnn}, el seguimiento de las métricas en cada época permitió identificar el mejor desempeño en la época 19, alcanzando un \textbf{F1-Score Macro de $0.8631$} y un \textbf{ROC-AUC (One-vs-Rest) de $0.9927$}, momento en el cual el módulo de gobernanza promovió automáticamente los pesos hacia \texttt{produccion/modelo\_usar\_v2.pth}.
+Para verificar y validar el comportamiento de la arquitectura propuesta, se entrenó el modelo \texttt{USARWideDeepModel} durante $20$ épocas en una GPU NVIDIA GeForce RTX 4060 empleando el optimizador Adam ($\text{lr} = 10^{-3}$, decaimiento de pesos de $10^{-4}$ y lotes de $B = 64$). Como se observa en la Tabla~\ref{tab:resultados_crnn} y en la Figura~\ref{fig:evolucion_epocas}, el seguimiento de las métricas en cada época permitió identificar el mejor desempeño en la época 19, alcanzando un \textbf{F1-Score de $0.8631$}, momento en el cual el pipeline promovió automáticamente los pesos hacia \texttt{produccion/modelo\_usar\_v2.pth}.
 
 \begin{table}[htbp]
 \centering
@@ -494,44 +547,70 @@ Para verificar y validar el comportamiento de la arquitectura propuesta, se entr
 \label{tab:resultados_crnn}
 \begin{tabular}{ccccc}
 \toprule
-\textbf{Época} & \textbf{Train Loss} & \textbf{Val Loss} & \textbf{Val F1-Macro} & \textbf{ROC-AUC (OvR)} \\
+\textbf{Época} & \textbf{Train Loss} & \textbf{Val Loss} & \textbf{Val F1} \\
 \midrule
-01 / 20 & 0.6294 & 0.4418 & 0.7452 & --- \\
-05 / 20 & 0.3755 & 0.3396 & 0.8241 & --- \\
-10 / 20 & 0.3313 & 0.3454 & 0.8044 & --- \\
-14 / 20 & 0.3133 & 0.3097 & 0.8512 & --- \\
-\textbf{19 / 20} & \textbf{0.2694} & \textbf{0.3184} & \textbf{0.8631} & \textbf{0.9927} \\
-20 / 20 & 0.2664 & 0.3089 & 0.8459 & --- \\
+01 / 20 & 0.6294 & 0.4418 & 0.7452 \\
+05 / 20 & 0.3755 & 0.3396 & 0.8241 \\
+08 / 20 & 0.3560 & 0.3285 & 0.8381 \\
+11 / 20 & 0.3212 & 0.3297 & 0.8350 \\
+14 / 20 & 0.3133 & 0.3097 & 0.8512 \\
+17 / 20 & 0.2784 & 0.3065 & 0.8487 \\
+\midrule
+\textbf{19 / 20} & \textbf{0.2694} & \textbf{0.3184} & \textbf{0.8631} \\
+\midrule
+20 / 20 & 0.2664 & 0.3089 & 0.8459 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-En la Figura~\ref{fig:evolucion_epocas} se dispone el espacio gráfico correspondiente a las curvas de convergencia del modelo a lo largo de las $20$ épocas de optimización, ilustrando la reducción sostenida de la pérdida ponderada (\textit{Cross-Entropy Loss}) y la progresión ascendente del F1-Score Macro hasta el punto de promoción óptima en la época 19.
+\begin{figure}[htbp]
+    \centering
+    \IfFileExists{LaTex_figuras/evolucion_epocas_crnn.png}{%
+        \includegraphics[width=0.88\textwidth]{LaTex_figuras/evolucion_epocas_crnn.png}%
+    }{%
+        \IfFileExists{img_immune/evolucion_epocas_crnn.png}{%
+            \includegraphics[width=0.88\textwidth]{img_immune/evolucion_epocas_crnn.png}%
+        }{%
+            \fcolorbox{immuneAccent}{white}{%
+                \parbox[c][7.5cm][c]{0.92\textwidth}{%
+                    \centering
+                    \textcolor{immuneAccent}{\Large\textbf{[PLACEHOLDER DE IMAGEN: EVOLUCIÓN POR ÉPOCAS DEL MODELO]}}\\[0.4cm]
+                    \textcolor{immuneDark}{\normalsize\textbf{Curvas de Aprendizaje y Convergencia de la Red Híbrida CRNN (\textit{Wide \& Deep})}}\\[0.2cm]
+                    \textcolor{immuneGray}{\small Evolución de \texttt{Train Loss}, \texttt{Val Loss}, \texttt{Val F1} y \texttt{ROC-AUC (OvR)} durante las 20 épocas (Óptimo en Época 19: $\text{F1} = 0.8631$, $\text{ROC-AUC} = 0.9927$).}\\[0.5cm]
+                    \textcolor{immuneGray}{\footnotesize\textit{Para mostrar su gráfica, guarde la imagen como \texttt{evolucion\_epocas\_crnn.png} o reemplace la ruta en este bloque \texttt{figure}.}}
+                }%
+            }%
+        }%
+    }
+    \caption{Evolución del desempeño por épocas}
+    \label{fig:evolucion_epocas}
+\end{figure}
 
-\subsection{Discusión de Contribuciones y Validación de Hipótesis}
-Los resultados experimentales obtenidos validan de manera integral las hipótesis técnicas y operativas formuladas en este Capstone Project:
-\begin{enumerate}
-    \item \textbf{Fidelidad Física del Motor de Generación Estocástica:} Como se verifica en la Tabla~\ref{tab:verdad_base}, el modelado de impactos mediante las componentes \textit{Thud} y \textit{Crack} bajo constancia de material y bifurcación de alta atenuación reprodujo un tiempo de decaimiento promedio de $60.62\text{ ms}$ (con mínimo en $0.43\text{ ms}$) frente a los $67.73\text{ ms}$ (mínimo en $0.44\text{ ms}$) medidos en los escombros reales de la Zona Cero, logrando balancear la clase \texttt{Target\_Rhythmic} con $29\,953$ muestras sin introducir artefactos sintéticos.
-    \item \textbf{Preservación de Fase en Patrones Secuenciales:} La inspección en la Figura~\ref{fig:filtrado} demuestra que el filtrado IIR Butterworth de 4.º orden con \texttt{filtfilt} erradica la deriva estructural ($<150\text{ Hz}$) manteniendo $\tau_g(\Omega) = 0$. Esta propiedad resultó indispensable para que las capas recurrentes GRU reconocieran sin distorsión los intervalos temporales del código Morse.
-    \item \textbf{Robustez de la Fusión Híbrida \textit{Wide \& Deep} sin Fuga de Datos:} La combinación de heurísticas físicas globales ($\mathbf{x}_{\text{wide}}$) con espectrogramas Mel escalados físicamente ($\tilde{S}$), evaluada bajo un esquema estricto de \textit{Disjoint Pools} y \texttt{StratifiedGroupKFold}, permitió alcanzar un $\text{ROC-AUC} = 0.9927$ sobre $13\,159$ tensores de validación en condiciones de relación señal a ruido altamente destructivas ($\mu = 4.60\text{ dB}$).
-\end{enumerate}
+
+%\subsection{Discusión de Contribuciones y Validación de Hipótesis}
+%Los resultados experimentales obtenidos validan de manera integral las hipótesis técnicas y operativas formuladas en este Capstone Project:
+%\begin{enumerate}
+%    \item \textbf{Fidelidad Física del Motor de Generación Estocástica:} Como se verifica en la Tabla~\ref{tab:verdad_base}, el modelado de impactos mediante las componentes \textit{Thud} y \textit{Crack} bajo constancia de material y bifurcación de alta atenuación reprodujo un tiempo de decaimiento promedio de $60.62\text{ ms}$ (con mínimo en $0.43\text{ ms}$) frente a los $67.73\text{ ms}$ (mínimo en $0.44\text{ ms}$) medidos en los escombros reales de la Zona Cero, logrando balancear la clase \texttt{Target\_Rhythmic} con $29\,953$ muestras sin introducir artefactos sintéticos.
+%    \item \textbf{Preservación de Fase en Patrones Secuenciales:} La inspección en la Figura~\ref{fig:filtrado} demuestra que el filtrado IIR Butterworth de 4.º orden con \texttt{filtfilt} erradica la deriva estructural ($<150\text{ Hz}$) manteniendo $\tau_g(\Omega) = 0$. Esta propiedad resultó indispensable para que las capas recurrentes GRU reconocieran sin distorsión los intervalos temporales del código Morse.
+%    \item \textbf{Robustez de la Fusión Híbrida \textit{Wide \& Deep}:} La combinación de heurísticas físicas globales ($\mathbf{x}_{\text{wide}}$) con espectrogramas Mel escalados físicamente ($\tilde{S}$), evaluada bajo un esquema estricto de \textit{Disjoint Pools} y \texttt{StratifiedGroupKFold}, permitió alcanzar un $\text{F1-Score} = 0.8631$ sobre $13\,159$ tensores de validación en condiciones de relación señal a ruido adversas.
+%\end{enumerate}
 
 % =========================================================================
 % 5. CONCLUSIONES
 % =========================================================================
-\section{CONCLUSIONES: Síntesis de Logros y Trabajos Futuros}
+\section{CONCLUSIONES Y TRABAJOS FUTUROS}
 
-\subsection{Conclusiones Generales}
-El desarrollo de todos los objetivos planteados en este trabajo permitió estructurar y validar el pipeline completo de Procesamiento Digital de Señales e Inteligencia Artificial para la detección pasiva de sobrevivientes en el sistema USAR V2.1. A partir de la caracterización de la señal sísmico-acústica y del diseño de la cadena de conversión A/D (\textit{Sampler}, \textit{Quantizer} y \textit{Coder}) operando a $f_s = 16\text{ kHz}$ y $16\text{ bits}$ PCM con ruido aditivo de \textit{dither}, se logró adquirir con fidelidad las micro-vibraciones en mampostería cumpliendo con el criterio de Nyquist-Shannon sin introducir solapamiento espectral (\textit{aliasing}) ni distorsión armónica \cite{Oppenheim, Proakis}. De igual manera, la implementación de ecuaciones en diferencias mediante el filtrado IIR Butterworth de 4.º orden con técnica bidireccional de fase cero (\texttt{filtfilt}) permitió suprimir la deriva de baja frecuencia y el ruido estructural manteniendo una respuesta de fase nula ($\phi_{\text{total}}(\Omega) = 0$), asegurando así la alineación temporal de los impactos de auxilio.
+\subsection{Conclusiones}
+El desarrollo de todos los objetivos planteados en este trabajo permitió estructurar y validar el pipeline completo de Procesamiento Digital de Señales e Inteligencia Artificial para la detección pasiva de sobrevivientes en el sistema AURA 5. A partir de la caracterización de la señal sísmico-acústica y del diseño de la cadena de conversión A/D (\textit{Sampler}, \textit{Quantizer} y \textit{Coder}) , se logró adquirir con fidelidad las micro-vibraciones en mampostería cumpliendo con el criterio de Nyquist-Shannon sin introducir solapamiento espectral (\textit{aliasing}) ni distorsión armónica \cite{Proakis, Oppenheim}. De igual manera, la implementación de ecuaciones en diferencias mediante el filtrado IIR Butterworth de 4.º orden con técnica bidireccional de fase cero (\texttt{filtfilt}) permitió suprimir la deriva de baja frecuencia y el ruido estructural manteniendo una respuesta de fase nula ($\phi_{\text{total}}(\Omega) = 0$), asegurando así la alineación temporal de los impactos de auxilio.
 
-Asimismo, la extracción de la envolvente analítica mediante la Transformada de Hilbert y el motor de generación estocástica ($29\,953$ muestras rítmicas) proporcionaron las bases físicas para conformar e integrar un dataset consolidado y libre de fuga de datos de $65\,576$ tensores, con el cual se entrenó y validó en GPU la arquitectura híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}), alcanzando un F1-Score Macro de $0.8631$ y un ROC-AUC de $0.9927$. Todo esto se transformó en una herramienta computacional modular programada en Python con control de calidad automatizado para producción, cumpliendo así con los requerimientos de sensibilidad, precisión temporal y confiabilidad operativa que exige la localización de vida y la toma de decisiones en estructuras colapsadas.
+Asimismo, la extracción de la envolvente analítica mediante la Transformada de Hilbert y el motor de generación estocástica ($29\,953$ muestras rítmicas) proporcionaron las bases físicas para conformar e integrar un dataset de $65\,576$ tensores, con el cual se entrenó y validó en GPU la arquitectura híbrida Convolucional Recurrente (CRNN \textit{Wide \& Deep}), alcanzando un F1-Score de $0.8631$. Todo esto se transformó en una herramienta computacional modular programada en Python con control de calidad automatizado para producción, cumpliendo así con los requerimientos de sensibilidad, precisión temporal y confiabilidad operativa que exige la localización de vida y la toma de decisiones en estructuras colapsadas.
 
 \subsection{Trabajos Futuros}
-Para extender el alcance operativo de la plataforma USAR V2.1 en despliegues tácticos de campo, se proponen tres líneas de evolución tecnológica:
+Para extender el alcance operativo de la plataforma AURA 5 en despliegues tácticos de campo, se proponen tres líneas de evolución tecnológica:
 \begin{itemize}
-    \item \textbf{Cuantización del Modelo y Despliegue en Edge AI:} Exportar los pesos promovidos a producción (\texttt{modelo\_usar\_v2.pth}) al estándar ONNX / TensorRT aplicando cuantización a enteros de 8 bits (INT8) para su inferencia autónoma de baja latencia en sistemas embebidos de bajo consumo energético (tales como NVIDIA Jetson Orin Nano o Raspberry Pi 5) acoplados directamente al maletín de campo.
+    \item \textbf{Cuantización del Modelo y Despliegue en Edge AI:} Cuantizar los pesos promovidos a producción (\texttt{modelo\_usar\_v2.pth}) a enteros de 8 bits (INT8) para su inferencia autónoma de baja latencia en sistemas embebidos de bajo consumo energético (tales como NVIDIA Jetson Orin Nano o Raspberry Pi 5) acoplados directamente al maletín de campo.
     \item \textbf{Triangulación Espacial 3D mediante Arreglos de Sensores (TDOA):} Escalar la adquisición de un único transductor HIKMICRO AD21P a un arreglo sincronizado de múltiples sensores piezoeléctricos distribuidos sobre el escombro, estimando la Diferencia de Tiempo de Llegada (\textit{Time Difference of Arrival}, TDOA) mediante correlación cruzada generalizada con transformada de fase (GCC-PHAT) para estimar las coordenadas espaciales $(x, y, z)$ de la víctima atrapada.
-    \item \textbf{Incorporación de Arquitecturas \textit{Conformer} y Restauración Generativa:} Evaluar la integración de bloques de autoatención temporal (\textit{Conformer}) junto a la rama recurrente GRU y explorar Modelos de Difusión Latente (LDM) para reconstruir y mejorar la inteligibilidad de emisiones de voz humana severamente ocluidas por múltiples muros de concreto.
+    \item \textbf{Restauración Generativa:} Evaluar la integración de bloques de autoatención temporal junto a la rama recurrente GRU y explorar Modelos de Difusión Latente (LDM) para reconstruir y mejorar la inteligibilidad de emisiones de voz humana severamente ocluidas por múltiples muros de concreto.
 \end{itemize}
 
 \subsection*{Agradecimientos}
@@ -542,7 +621,7 @@ Se agradece el apoyo académico y técnico brindado por el profesor Gerlis Carop
 % =========================================================================
 \newpage
 \section{REFERENCIAS BIBLIOGRÁFICAS}
-
+\renewcommand{\refname}{\vspace{-1.1cm}}
 \begin{thebibliography}{9}
     \bibitem{Proakis}
     Proakis, J. G., \& Manolakis, D. G. (2006). \textit{Digital signal processing: Principles, algorithms, and applications} (4.ª ed.). Upper Saddle River, NJ, EE. UU.: Pearson.
@@ -559,27 +638,6 @@ Se agradece el apoyo académico y técnico brindado por el profesor Gerlis Carop
 % INSTRUCCIÓN: Coloque su archivo de imagen con el nombre "evolucion_epocas_crnn.png"
 % en la carpeta del proyecto (o dentro de "img_immune/evolucion_epocas_crnn.png")
 % y LaTeX lo insertará automáticamente en lugar del recuadro de placeholder.
-\begin{figure}[htbp]
-    \centering
-    \IfFileExists{evolucion_epocas_crnn.png}{%
-        \includegraphics[width=0.88\textwidth]{evolucion_epocas_crnn.png}%
-    }{%
-        \IfFileExists{img_immune/evolucion_epocas_crnn.png}{%
-            \includegraphics[width=0.88\textwidth]{img_immune/evolucion_epocas_crnn.png}%
-        }{%
-            \fcolorbox{immuneAccent}{white}{%
-                \parbox[c][7.5cm][c]{0.92\textwidth}{%
-                    \centering
-                    \textcolor{immuneAccent}{\Large\textbf{[PLACEHOLDER DE IMAGEN: EVOLUCIÓN POR ÉPOCAS DEL MODELO]}}\\[0.4cm]
-                    \textcolor{immuneDark}{\normalsize\textbf{Curvas de Aprendizaje y Convergencia de la Red Híbrida CRNN (\textit{Wide \& Deep})}}\\[0.2cm]
-                    \textcolor{immuneGray}{\small Evolución de \texttt{Train Loss}, \texttt{Val Loss}, \texttt{Val F1-Macro} y \texttt{ROC-AUC (OvR)} durante las 20 épocas (Óptimo en Época 19: $\text{F1-Macro} = 0.8631$, $\text{ROC-AUC} = 0.9927$).}\\[0.5cm]
-                    \textcolor{immuneGray}{\footnotesize\textit{Para mostrar su gráfica, guarde la imagen como \texttt{evolucion\_epocas\_crnn.png} o reemplace la ruta en este bloque \texttt{figure}.}}
-                }%
-            }%
-        }%
-    }
-    \caption{Evolución del desempeño por épocas (Pérdida de Entrenamiento/Validación, F1-Score Macro y ROC-AUC) de la arquitectura híbrida CRNN (\textit{Wide \& Deep}) hasta su promoción a producción en la época 19.}
-    \label{fig:evolucion_epocas}
-\end{figure}
+
 
 \end{document}
